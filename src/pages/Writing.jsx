@@ -1,6 +1,9 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import './Writing.css';
+
+const INITIAL_ARTICLE_COUNT = 5;
 
 const publications = [
   {
@@ -124,6 +127,9 @@ const articles = [
 
 function Writing() {
   const pageRef = useScrollReveal();
+  const [showAll, setShowAll] = useState(false);
+  const visibleArticles = showAll ? articles : articles.slice(0, INITIAL_ARTICLE_COUNT);
+  const hiddenCount = articles.length - INITIAL_ARTICLE_COUNT;
 
   return (
     <div className="writing-page" ref={pageRef}>
@@ -213,7 +219,7 @@ function Writing() {
             <span className="section-rule" aria-hidden="true" />
           </div>
           <div className="wp__list">
-            {articles.map((a, i) => (
+            {visibleArticles.map((a, i) => (
               <Link
                 key={i}
                 to={`/blog/${a.slug}`}
@@ -236,6 +242,14 @@ function Writing() {
                 <span className="wp__row-cta" aria-hidden="true">Read &rarr;</span>
               </Link>
             ))}
+            {!showAll && hiddenCount > 0 && (
+              <button
+                className="wp__show-more fade-up"
+                onClick={() => setShowAll(true)}
+              >
+                Show {hiddenCount} more
+              </button>
+            )}
           </div>
         </div>
       </section>
