@@ -8,12 +8,14 @@ const publications = [
     date: 'DEC 2026',
     title: 'Why fashion designers sketch in fabric, not pixels',
     url: 'https://medium.com/user-experience-design-1/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b',
+    image: '/fashion-sketching-hero.jpeg',
   },
   {
     publication: 'Bootcamp',
     date: 'DEC 2026',
     title: 'Your AI has a personality disorder',
     url: 'https://medium.com/design-bootcamp/your-ai-has-a-personality-disorder-ac22d04dfae2',
+    image: '/voice-governance-hero.jpeg',
   },
 ];
 
@@ -152,26 +154,27 @@ function Writing() {
             <p className="section-label">Published In</p>
             <span className="section-rule" aria-hidden="true" />
           </div>
-          <div className="wp__pub-list">
+          <div className="wp__list">
             {publications.map((p, i) => (
               <a
                 key={i}
                 href={p.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`wp__pub-row fade-up stagger-${i + 1}`}
+                className={`wp__row fade-up stagger-${i + 1}`}
               >
-                <div className="wp__pub-body">
-                  <p className="wp__pub-meta">
-                    <span className="wp__pub-name">{p.publication}</span>
-                    <span className="wp__row-sep" aria-hidden="true">&middot;</span>
-                    <span className="wp__pub-date">{p.date}</span>
-                  </p>
-                  <h3 className="wp__pub-title">{p.title}</h3>
+                <div className="wp__row-image">
+                  <img src={p.image} alt={p.title} className="wp__row-img" />
                 </div>
-                <span className="wp__pub-cta" aria-hidden="true">
-                  Read &rarr;
-                </span>
+                <div className="wp__row-body">
+                  <p className="wp__row-meta">
+                    <span className="wp__row-year">{p.publication}</span>
+                    <span className="wp__row-sep" aria-hidden="true">&middot;</span>
+                    <span className="wp__row-date">{p.date}</span>
+                  </p>
+                  <h3 className="wp__row-title">{p.title}</h3>
+                </div>
+                <span className="wp__row-cta" aria-hidden="true">Read &rarr;</span>
               </a>
             ))}
           </div>
