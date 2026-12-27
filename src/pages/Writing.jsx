@@ -9,12 +9,14 @@ const mmdArticles = [
   {
     date: 'DEC 2026',
     title: 'The trust gap between the demo and the deploy',
+    description: 'Why AI products lose trust after the pilot, and how to design the landing between the demo and Day 1.',
     url: 'https://medium.com/mind-meets-design/the-trust-gap-between-the-demo-and-the-deploy-7e79d4edd920',
     image: '/mmd-trust-gap-hero.jpeg',
   },
   {
     date: 'DEC 2026',
     title: 'What a fitting room teaches about onboarding',
+    description: "Nobody decides to buy the dress when they buy the dress. The decision happened five minutes earlier, in a sequence so smooth it barely registered.",
     url: 'https://medium.com/mind-meets-design/what-a-fitting-room-teaches-about-onboarding-35dd660abf79',
     image: '/mmd-fitting-room-hero.jpeg',
   },
@@ -25,6 +27,7 @@ const publications = [
     publication: 'UX Collective',
     date: 'DEC 2026',
     title: 'Why fashion designers sketch in fabric, not pixels',
+    description: 'The medium you prototype in shapes the solutions you can imagine. Fashion\'s draping studio knows this. Product design is catching up.',
     url: 'https://medium.com/user-experience-design-1/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b',
     image: '/fashion-sketching-hero.jpeg',
   },
@@ -32,6 +35,7 @@ const publications = [
     publication: 'Bootcamp',
     date: 'DEC 2026',
     title: 'Your AI has a personality disorder',
+    description: "The most corrosive failure in AI product design isn't hallucination. It's the voice that keeps changing.",
     url: 'https://medium.com/design-bootcamp/your-ai-has-a-personality-disorder-ac22d04dfae2',
     image: '/voice-governance-hero.jpeg',
   },
@@ -194,6 +198,7 @@ function Writing() {
                     <span className="wp__row-date">{p.date}</span>
                   </p>
                   <h3 className="wp__row-title">{p.title}</h3>
+                  <p className="wp__row-desc">{p.description}</p>
                 </div>
                 <span className="wp__row-cta" aria-hidden="true">Read &rarr;</span>
               </a>
@@ -228,6 +233,7 @@ function Writing() {
                     <span className="wp__row-date">{a.date}</span>
                   </p>
                   <h3 className="wp__row-title">{a.title}</h3>
+                  <p className="wp__row-desc">{a.description}</p>
                 </div>
                 <span className="wp__row-cta" aria-hidden="true">Read &rarr;</span>
               </a>
