@@ -217,6 +217,10 @@
   padding-bottom: 4rem;
 }
 
+.wp__articles .wp__row:first-child {
+  border-top: none;
+}
+
 @media (max-width: 768px) {
   .wp__row {
     grid-template-columns: 1fr;
