@@ -58,41 +58,6 @@
   padding-bottom: 2rem;
 }
 
-.wp__mmd-card {
-  border: 1px solid var(--color-border);
-  border-radius: 12px;
-  padding: 2.5rem;
-  background: var(--color-card);
-}
-
-.wp__mmd-desc {
-  font-family: var(--font-body);
-  font-size: 1rem;
-  line-height: 1.75;
-  color: var(--color-warm);
-  margin: 0 0 1.5rem;
-  max-width: 540px;
-}
-
-.wp__mmd-link {
-  font-family: var(--font-body);
-  font-size: 0.9375rem;
-  font-weight: 500;
-  color: var(--color-accent);
-  text-decoration: none;
-  transition: opacity 0.2s ease;
-}
-
-.wp__mmd-link:hover {
-  opacity: 0.8;
-}
-
-@media (max-width: 768px) {
-  .wp__mmd-card {
-    padding: 1.75rem;
-  }
-}
-
 /* ── Article list (editorial rows) ── */
 .wp__list {
   display: flex;
@@ -214,6 +179,18 @@
 
 .wp__row:hover .wp__row-cta {
   color: var(--color-accent);
+}
+
+.wp__mmd {
+  padding-top: 0 !important;
+}
+
+.wp__mmd .wp__row:first-child {
+  border-top: none;
+}
+
+.wp__mmd .wp__row:last-child {
+  border-bottom: none;
 }
 
 .wp__articles {

@@ -5,6 +5,21 @@ import './Writing.css';
 
 const INITIAL_ARTICLE_COUNT = 5;
 
+const mmdArticles = [
+  {
+    date: 'DEC 2026',
+    title: 'The trust gap between the demo and the deploy',
+    url: 'https://medium.com/mind-meets-design/the-trust-gap-between-the-demo-and-the-deploy-7e79d4edd920',
+    image: '/mmd-trust-gap-hero.jpeg',
+  },
+  {
+    date: 'DEC 2026',
+    title: 'What a fitting room teaches about onboarding',
+    url: 'https://medium.com/mind-meets-design/what-a-fitting-room-teaches-about-onboarding-35dd660abf79',
+    image: '/mmd-fitting-room-hero.jpeg',
+  },
+];
+
 const publications = [
   {
     publication: 'UX Collective',
@@ -194,19 +209,29 @@ function Writing() {
             <p className="section-label">Mind Meets Design</p>
             <span className="section-rule" aria-hidden="true" />
           </div>
-          <div className="wp__mmd-card fade-up">
-            <p className="wp__mmd-desc">
-              An ongoing essay series on the behavioral layer of design.
-              The product changes. The mind doesn&rsquo;t.
-            </p>
-            <a
-              href="https://medium.com/mind-meets-design"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="wp__mmd-link"
-            >
-              Read on Medium &rarr;
-            </a>
+          <div className="wp__list">
+            {mmdArticles.map((a, i) => (
+              <a
+                key={i}
+                href={a.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`wp__row fade-up stagger-${i + 1}`}
+              >
+                <div className="wp__row-image">
+                  <img src={a.image} alt={a.title} className="wp__row-img" />
+                </div>
+                <div className="wp__row-body">
+                  <p className="wp__row-meta">
+                    <span className="wp__row-year">Mind Meets Design</span>
+                    <span className="wp__row-sep" aria-hidden="true">&middot;</span>
+                    <span className="wp__row-date">{a.date}</span>
+                  </p>
+                  <h3 className="wp__row-title">{a.title}</h3>
+                </div>
+                <span className="wp__row-cta" aria-hidden="true">Read &rarr;</span>
+              </a>
+            ))}
           </div>
         </div>
       </section>
