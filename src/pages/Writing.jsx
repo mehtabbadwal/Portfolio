@@ -2,6 +2,21 @@ import { Link } from 'react-router-dom';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import './Writing.css';
 
+const publications = [
+  {
+    publication: 'UX Collective',
+    date: 'DEC 2026',
+    title: 'Why fashion designers sketch in fabric, not pixels',
+    url: 'https://medium.com/user-experience-design-1/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b',
+  },
+  {
+    publication: 'Bootcamp',
+    date: 'DEC 2026',
+    title: 'Your AI has a personality disorder',
+    url: 'https://medium.com/design-bootcamp/your-ai-has-a-personality-disorder-ac22d04dfae2',
+  },
+];
+
 const articles = [
   {
     year: '2026',
@@ -115,27 +130,85 @@ function Writing() {
       <section className="wp__header section">
         <div className="container">
           <div className="wp__section-header fade-up">
-            <p className="section-label">Mind Meets Design</p>
+            <p className="section-label">Writing</p>
             <span className="section-rule" aria-hidden="true" />
           </div>
           <h1 className="wp__title fade-up">
             It starts with observation.{' '}
             <span className="wp__title--accent">Everything else follows.</span>
           </h1>
-          <div className="wp__header-flex">
-            <p className="wp__intro fade-up">
-              I write when something I notice in daily life connects to something
-              I&rsquo;ve been thinking about in design. It&rsquo;s not a content
-              strategy. It&rsquo;s just what happens when you pay attention.
-            </p>
-            <p className="wp__count fade-up">{articles.length} essays</p>
+          <p className="wp__intro fade-up">
+            I write about the behavioral layer of design. What actually happens
+            when people meet the things we build for them. I publish in design
+            journals and on Mind Meets Design, my essay series on Medium.
+          </p>
+        </div>
+      </section>
+
+      {/* ── Published In ── */}
+      <section className="wp__published section">
+        <div className="container">
+          <div className="wp__section-header fade-up">
+            <p className="section-label">Published In</p>
+            <span className="section-rule" aria-hidden="true" />
+          </div>
+          <div className="wp__pub-list">
+            {publications.map((p, i) => (
+              <a
+                key={i}
+                href={p.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`wp__pub-row fade-up stagger-${i + 1}`}
+              >
+                <div className="wp__pub-body">
+                  <p className="wp__pub-meta">
+                    <span className="wp__pub-name">{p.publication}</span>
+                    <span className="wp__row-sep" aria-hidden="true">&middot;</span>
+                    <span className="wp__pub-date">{p.date}</span>
+                  </p>
+                  <h3 className="wp__pub-title">{p.title}</h3>
+                </div>
+                <span className="wp__pub-cta" aria-hidden="true">
+                  Read &rarr;
+                </span>
+              </a>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* ── Article List ── */}
+      {/* ── Mind Meets Design ── */}
+      <section className="wp__mmd section">
+        <div className="container">
+          <div className="wp__section-header fade-up">
+            <p className="section-label">Mind Meets Design</p>
+            <span className="section-rule" aria-hidden="true" />
+          </div>
+          <div className="wp__mmd-card fade-up">
+            <p className="wp__mmd-desc">
+              An ongoing essay series on the behavioral layer of design.
+              The product changes. The mind doesn&rsquo;t.
+            </p>
+            <a
+              href="https://medium.com/mind-meets-design"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="wp__mmd-link"
+            >
+              Read on Medium &rarr;
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Earlier Writing ── */}
       <section className="wp__articles section">
         <div className="container">
+          <div className="wp__section-header fade-up">
+            <p className="section-label">Earlier Writing</p>
+            <span className="section-rule" aria-hidden="true" />
+          </div>
           <div className="wp__list">
             {articles.map((a, i) => (
               <Link
