@@ -131,16 +131,20 @@ function About() {
                 </span>
               </h2>
               <p className="about__work-body fade-up">
-                Right now I&rsquo;m leading product and UX at a startup &mdash; full
-                stack, strategy to screen. The kind of work where decisions get made
-                quickly and you live with the consequences.
+                Right now I design conversational AI. The interface is the
+                conversation itself. Getting the behavioral layer wrong means the
+                whole interaction falls apart.
               </p>
               <p className="about__work-body fade-up">
-                I&rsquo;ve built AI into how I work, but not for the obvious reasons.{' '}
-                <strong>Having something that will question every assumption without
-                getting tired of it</strong> has changed what I can produce alone.
-                Custom Claude workflows for design system creation, UX review,
-                copywriting. Not to move faster &mdash; to think harder.
+                I write about this for design publications. What&rsquo;s actually
+                happening when someone talks to a machine and thinks they&rsquo;re
+                just asking a question.
+              </p>
+              <p className="about__work-body fade-up">
+                I&rsquo;ve built AI into how I work, but not for the obvious
+                reasons. Having something that will question every assumption
+                without getting tired of it has changed what I can produce alone.
+                Everything I ship has been argued with.
               </p>
             </div>
             <div className="about__work-photo fade-up">
