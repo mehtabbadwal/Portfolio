@@ -55,7 +55,7 @@ function WarmSpot() {
         pointerEvents: 'none',
         zIndex: 0,
         transform: 'translate(-50%, -50%)',
-        background: 'radial-gradient(circle, rgba(196,96,62,0.06) 0%, rgba(196,96,62,0.02) 40%, transparent 70%)',
+        background: 'radial-gradient(circle, rgba(196,96,62,0.12) 0%, rgba(196,96,62,0.05) 40%, transparent 70%)',
         opacity: 0,
         transition: 'opacity 0.4s ease',
         willChange: 'left, top',
