@@ -31,7 +31,7 @@ function TheStickinessTrap() {
       </Paragraph>
 
       <Paragraph>
-        This is not a paradox. It&rsquo;s a system behaving exactly as designed &mdash; just not in the
+        This is not a paradox. It&rsquo;s a system behaving exactly as designed. Just not in the
         way anyone intended.
       </Paragraph>
 
@@ -44,8 +44,8 @@ function TheStickinessTrap() {
         to do with the interface. Processes get built around the tool. Data gets migrated into it.
         Compliance workflows get configured inside it. Integrations get connected to it. IT configurations
         get layered on top of it. And quietly, over months and years, the institutional knowledge of how
-        to navigate it &mdash; including all the workarounds, the known bugs, the unofficial shortcuts
-        &mdash; gets distributed across the people who use it daily.
+        to navigate it, including all the workarounds, the known bugs, the unofficial shortcuts,
+        gets distributed across the people who use it daily.
       </Paragraph>
 
       <Paragraph>
@@ -71,14 +71,14 @@ function TheStickinessTrap() {
 
       <Paragraph>
         When a product team sees high retention, the natural instinct is to read it as a signal of
-        success. Users are staying &mdash; the product must be working. This reading feels reasonable
+        success. Users are staying, so the product must be working. This reading feels reasonable
         and it is almost always wrong in enterprise contexts.
       </Paragraph>
 
       <PullQuote>
         High retention in B2B is not the same thing as high satisfaction. It is not even a reliable
-        proxy for it. It is simply evidence that the switching cost exceeded the pain threshold
-        &mdash; for now.
+        proxy for it. It is simply evidence that the switching cost exceeded the pain threshold.
+        For now.
       </PullQuote>
 
       <Paragraph>
@@ -92,7 +92,7 @@ function TheStickinessTrap() {
         Until it doesn&rsquo;t. Because switching costs don&rsquo;t grow indefinitely. Competitors build
         migration tools. Organizations get acquired and inherit different systems. New leadership arrives
         with different preferences. And the product that survived on captive users suddenly faces a
-        credible exit path &mdash; with an accumulated deficit of genuine user trust that makes recovery
+        credible exit path, with an accumulated deficit of genuine user trust that makes recovery
         very difficult.
       </Paragraph>
 
@@ -106,8 +106,8 @@ function TheStickinessTrap() {
       </Paragraph>
 
       <Paragraph>
-        First question: if switching were free &mdash; zero migration cost, zero retraining, zero
-        integration work &mdash; would users choose to stay?
+        First question: if switching were free, zero migration cost, zero retraining, zero
+        integration work, would users choose to stay?
       </Paragraph>
 
       <Paragraph>
@@ -118,12 +118,12 @@ function TheStickinessTrap() {
       <Paragraph>
         These questions are harder to answer than they look. They require honest conversations with users
         that go beyond satisfaction surveys and NPS scores. But the answers tell you something no retention
-        metric can &mdash; whether users are staying because your product is genuinely valuable to them,
+        metric can: whether users are staying because your product is genuinely valuable to them,
         or because you&rsquo;ve made leaving expensive enough that they have no real choice.
       </Paragraph>
 
       <Paragraph>
-        The goal isn&rsquo;t to reduce switching costs &mdash; some of that is legitimate product depth
+        The goal isn&rsquo;t to reduce switching costs. Some of that is legitimate product depth
         and integration value, and that&rsquo;s worth building. The goal is to make sure that if switching
         were free, users would still choose to stay. That&rsquo;s the only version of retention that
         compounds over time rather than slowly eroding it.
@@ -133,7 +133,7 @@ function TheStickinessTrap() {
         Enterprise software that earns its users builds differently from software that captures them. It
         treats usability as a retention strategy, not a nice-to-have. It measures whether users are
         actively choosing the product, not just failing to leave it. And it asks harder questions about
-        its own renewal rates &mdash; not just whether customers renew, but why.
+        its own renewal rates. Not just whether customers renew, but why.
       </Paragraph>
 
       <PullQuote>

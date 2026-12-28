@@ -35,7 +35,7 @@ const caseStudies = [
   {
     year: '2024',
     tag: 'AI PRODUCT',
-    title: 'Qubera — AI Research Tool',
+    title: 'Qubera, AI Research Tool',
     description: 'Analysts knew what questions to ask. The tool just made them ask manually, every time.',
     image: 'qubera-hero.webp',
     metrics: [
@@ -80,7 +80,7 @@ const skills = [
     category: 'Design System',
     tags: 'Tokens, Components, Audits',
     hook: 'A design system process AI can actually follow.',
-    howToUse: "Knows what to build first, what to clarify before starting, and how to handle failures mid-way. Built through real use — not theory.",
+    howToUse: "Knows what to build first, what to clarify before starting, and how to handle failures mid-way. Built through real use, not theory.",
     downloadUrl: `${import.meta.env.BASE_URL}skills/design-system.zip`,
   },
   {
@@ -88,7 +88,7 @@ const skills = [
     category: 'UX Research',
     tags: 'Synthesis, Frameworks, Gaps',
     hook: "Understand why users aren't doing what you expected.",
-    howToUse: "You'll either get a clear direction grounded in behavior — or proof that your approach already works. Both are useful.",
+    howToUse: "You'll either get a clear direction grounded in behavior, or proof that your approach already works. Both are useful.",
     downloadUrl: `${import.meta.env.BASE_URL}skills/ux-research.zip`,
   },
   {
@@ -96,7 +96,7 @@ const skills = [
     category: 'UI Design',
     tags: 'Hierarchy, Spacing, Decisions',
     hook: 'Make visual decisions that actually hold.',
-    howToUse: "Not decoration. Structure. It works through spacing, scale, and hierarchy — and calls out what feels off, even when you can't name it.",
+    howToUse: "Not decoration. Structure. It works through spacing, scale, and hierarchy. Calls out what feels off, even when you can't name it.",
     downloadUrl: `${import.meta.env.BASE_URL}skills/ui-designer.zip`,
   },
   {
@@ -112,7 +112,7 @@ const skills = [
     category: 'Motion Design',
     tags: 'Claims, Choreography, Handoff',
     hook: 'Motion that tells the truth about your product.',
-    howToUse: "Runs a claims audit before touching timing curves. Catches what your animations are implying — and whether those implications are true. Specs Figma annotations, Lottie briefs, Rive state machines, and CSS, engineering-ready.",
+    howToUse: "Runs a claims audit before touching timing curves. Catches what your animations are implying, and whether those implications are true. Specs Figma annotations, Lottie briefs, Rive state machines, and CSS, engineering-ready.",
     downloadUrl: `${import.meta.env.BASE_URL}skills/motion-designer.zip`,
   },
 ];
@@ -214,7 +214,7 @@ function Projects() {
               The same way of reading, written down for designers and AIs to use.
             </h2>
             <p className="projects__skills-intro">
-              Most of what I do isn&rsquo;t tools or process &mdash; it&rsquo;s a
+              Most of what I do isn&rsquo;t tools or process. It&rsquo;s a
               way of reading problems. These skills are that reading, packaged.
               They give designers a better starting point.{' '}
               <strong>They&rsquo;re free.</strong>

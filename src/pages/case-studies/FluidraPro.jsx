@@ -26,7 +26,7 @@ function FluidraPro() {
             <p className="cs__hero-subtitle">
               Technicians had 40&ndash;60 minutes per appointment and an app that buried
               everything they needed. I redesigned the information architecture around
-              the field &mdash; not the system.
+              the field, not the system.
             </p>
           </div>
 
@@ -87,8 +87,8 @@ function FluidraPro() {
           <div className="cs__prose fade-up">
             <p className="cs__body">
               Pool technicians range from young tech-native workers to experienced
-              tradespeople in their 50s. They work outdoors &mdash; in sunlight, rain,
-              sometimes snow &mdash; often with wet hands and a narrow time window. This
+              tradespeople in their 50s. They work outdoors in sunlight, rain,
+              sometimes snow, often with wet hands and a narrow time window. This
               wasn&rsquo;t a user group I could design for from a desk.
             </p>
           </div>
@@ -127,13 +127,13 @@ function FluidraPro() {
           </div>
           <img
             src={`${import.meta.env.BASE_URL}fluidra-problem-eval-one.webp`}
-            alt="Problem evaluation — user feedback analysis"
+            alt="Problem evaluation, user feedback analysis"
             className="cs__solution-img"
             style={{ marginTop: '2.5rem' }}
           />
           <img
             src={`${import.meta.env.BASE_URL}fluidra-problem-eval-two.webp`}
-            alt="Problem evaluation — data analytics"
+            alt="Problem evaluation, data analytics"
             className="cs__solution-img"
             style={{ marginTop: '2rem' }}
           />
@@ -147,14 +147,14 @@ function FluidraPro() {
           <div className="cs__prose fade-up">
             <p className="cs__body">
               We went to actual pool sites and tested with technicians in the conditions
-              they work in every day &mdash; including direct sunlight. That decision
+              they work in every day, including direct sunlight. That decision
               changed the design in ways lab testing never would have. Contrast that looked
               fine on a monitor became unreadable outdoors. We iterated on contrast, type
               weight, and button sizing based on what we saw in the field.
             </p>
             <p className="cs__body">
               To validate the redesign more broadly, I ran unmoderated testing through
-              Userlytics with 12 users &mdash; comparing prototypes of the existing app and
+              Userlytics with 12 users, comparing prototypes of the existing app and
               the redesigned screens across task completion time, error rate, satisfaction,
               and task success rate. The results shifted several interaction patterns that
               had looked right in Figma but created friction in real use.
@@ -169,8 +169,8 @@ function FluidraPro() {
           <p className="cs__label fade-up">The Redesign</p>
           <div className="cs__prose fade-up">
             <p className="cs__body">
-              I started with the schedule screen &mdash; the entry point of every
-              technician&rsquo;s workflow &mdash; and redesigned outward. New schedule:
+              I started with the schedule screen, the entry point of every
+              technician&rsquo;s workflow, and redesigned outward. New schedule:
               clean, color-coded, scannable. Appointment details visible without expanding.
               Service log reachable in fewer taps.
             </p>
@@ -178,7 +178,7 @@ function FluidraPro() {
 
           <img
             src={`${import.meta.env.BASE_URL}fluidra-redesign.svg`}
-            alt="Schedule screen redesign — before and after"
+            alt="Schedule screen redesign, before and after"
             className="cs__solution-img"
             style={{ marginTop: '2.5rem' }}
           />
@@ -203,8 +203,8 @@ function FluidraPro() {
           {/* Design System */}
           <div className="cs__prose fade-up" style={{ marginTop: '2.5rem' }}>
             <p className="cs__body">
-              The Atlantis Design System &mdash; built on Open Sans and a blue palette
-              optimised for outdoor visibility &mdash; kept 42 screens consistent across
+              The Atlantis Design System, built on Open Sans and a blue palette
+              optimised for outdoor visibility, kept 42 screens consistent across
               the redesign.
             </p>
             <a
@@ -219,13 +219,13 @@ function FluidraPro() {
 
           <img
             src={`${import.meta.env.BASE_URL}fluidra-font.webp`}
-            alt="Typography — Open Sans font system"
+            alt="Typography, Open Sans font system"
             className="cs__solution-img"
             style={{ marginTop: '2rem' }}
           />
           <img
             src={`${import.meta.env.BASE_URL}fluidra-color.webp`}
-            alt="Color palette — optimized for outdoor visibility"
+            alt="Color palette, optimized for outdoor visibility"
             className="cs__solution-img"
             style={{ marginTop: '2rem' }}
           />
@@ -267,7 +267,7 @@ function FluidraPro() {
               would have shipped if we&rsquo;d only tested in a lab.
             </p>
             <p className="cs__body cs__body--emphasis">
-              Design for the conditions people actually work in &mdash; not the conditions
+              Design for the conditions people actually work in, not the conditions
               you test in.
             </p>
           </div>
@@ -288,7 +288,7 @@ function FluidraPro() {
               >
                 <img
                   src={`${import.meta.env.BASE_URL}fluidra-before.webp`}
-                  alt="Fluidra Pro — Before redesign"
+                  alt="Fluidra Pro, before redesign"
                   className="cs__solution-img"
                 />
               </a>
@@ -303,7 +303,7 @@ function FluidraPro() {
               >
                 <img
                   src={`${import.meta.env.BASE_URL}fluidra-after.webp`}
-                  alt="Fluidra Pro — After redesign"
+                  alt="Fluidra Pro, after redesign"
                   className="cs__solution-img"
                 />
               </a>

@@ -20,7 +20,7 @@ function WhyUsersDontSayWhatTheyFeel() {
       <Paragraph>
         Most user research asks people what they think about an interface. But the
         reality is that much of what drives user behavior happens before conscious
-        thought &mdash; in instinct, emotion, and physical reaction.
+        thought. In instinct, emotion, and physical reaction.
       </Paragraph>
 
       <SectionBreak>
@@ -31,7 +31,7 @@ function WhyUsersDontSayWhatTheyFeel() {
         One of the toughest challenges in UX design is this: users say they love a
         feature, but then they don&rsquo;t use it. I&rsquo;ve faced this countless
         times, and I learned that this disconnect isn&rsquo;t about users lying or bad
-        research &mdash; it&rsquo;s about how human consciousness works.
+        research. It&rsquo;s about how human consciousness works.
       </Paragraph>
 
       <Paragraph>
@@ -53,13 +53,13 @@ function WhyUsersDontSayWhatTheyFeel() {
 
       <Paragraph>
         When users tap a button, scroll a list, or fill a form, they experience it
-        physically &mdash; through rhythm, flow, resistance, even satisfaction. These
+        physically. Through rhythm, flow, resistance, even satisfaction. These
         feelings guide their actions far more than what they later say or think about
         the design.
       </Paragraph>
 
       <PullQuote>
-        Great UX isn&rsquo;t just about solving problems logically &mdash; it&rsquo;s
+        Great UX isn&rsquo;t just about solving problems logically. It&rsquo;s
         about designing how it feels to be a user.
       </PullQuote>
 
@@ -87,8 +87,8 @@ function WhyUsersDontSayWhatTheyFeel() {
       </Paragraph>
 
       <Paragraph>
-        Most research focuses on the last two, but I design for the very first
-        &mdash; the invisible foundation of all user behavior.
+        Most research focuses on the last two, but I design for the very first.
+        The invisible foundation of all user behavior.
       </Paragraph>
 
       <SectionBreak>
@@ -97,7 +97,7 @@ function WhyUsersDontSayWhatTheyFeel() {
 
       <Paragraph>
         Instagram&rsquo;s &ldquo;heart&rdquo; is more than a symbol. It&rsquo;s a
-        precise, satisfying gesture &mdash; the tap feels just right, the animation
+        precise, satisfying gesture. The tap feels just right, the animation
         follows smoothly, and it&rsquo;s easy to reach with your thumb. Instagram
         nailed the felt experience first, then the meaning.
       </Paragraph>
@@ -107,7 +107,7 @@ function WhyUsersDontSayWhatTheyFeel() {
       </SectionBreak>
 
       <Paragraph>
-        Body-first thinking: I don&rsquo;t just ask what something means &mdash; I
+        Body-first thinking: I don&rsquo;t just ask what something means. I
         ask how it feels to interact with.
       </Paragraph>
 
@@ -118,7 +118,7 @@ function WhyUsersDontSayWhatTheyFeel() {
 
       <Paragraph>
         Spatial design: I create interfaces that users don&rsquo;t just see but
-        physically inhabit &mdash; carefully considering thumb zones, gestures, and
+        physically inhabit. Carefully considering thumb zones, gestures, and
         spatial flow.
       </Paragraph>
 
@@ -144,7 +144,7 @@ function WhyUsersDontSayWhatTheyFeel() {
       </Paragraph>
 
       <PullQuote>
-        Don&rsquo;t ask users if they like something &mdash; ask what they feel in
+        Don&rsquo;t ask users if they like something. Ask what they feel in
         their body as they use it.
       </PullQuote>
 
@@ -169,7 +169,7 @@ function WhyUsersDontSayWhatTheyFeel() {
       </Paragraph>
 
       <PullQuote>
-        Interfaces are not just screens to look at &mdash; they are spaces users
+        Interfaces are not just screens to look at. They are spaces users
         inhabit physically and emotionally.
       </PullQuote>
 
@@ -178,7 +178,7 @@ function WhyUsersDontSayWhatTheyFeel() {
       </SectionBreak>
 
       <Paragraph>
-        Great UX isn&rsquo;t just about solving problems logically &mdash; it&rsquo;s
+        Great UX isn&rsquo;t just about solving problems logically. It&rsquo;s
         about designing how it feels to be a user. This approach leads to interfaces
         that users live intuitively, driving engagement and satisfaction at a deeper
         level.
@@ -190,13 +190,13 @@ function WhyUsersDontSayWhatTheyFeel() {
       </Paragraph>
 
       <Paragraph>
-        Design has always been about understanding people &mdash; but rarely do we ask
+        Design has always been about understanding people, but rarely do we ask
         how they feel in their bodies when they interact with what we create.
       </Paragraph>
 
       <Paragraph>
         When a user&rsquo;s hand hesitates above a button or their breath quickens
-        during a form, the interface is already speaking &mdash; even before words
+        during a form, the interface is already speaking. Even before words
         appear.
       </Paragraph>
 
@@ -206,7 +206,7 @@ function WhyUsersDontSayWhatTheyFeel() {
       </Paragraph>
 
       <PullQuote>
-        Because design isn&rsquo;t just about what users think &mdash; it&rsquo;s
+        Because design isn&rsquo;t just about what users think. It&rsquo;s
         about what their bodies remember.
       </PullQuote>
     </BlogPost>

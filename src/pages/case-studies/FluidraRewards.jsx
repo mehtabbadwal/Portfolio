@@ -25,7 +25,7 @@ function FluidraRewards() {
             <p className="cs__hero-subtitle">
               Pool professionals were logging into two separate apps to do one job. I
               led the end-to-end design of integrating Fluidra Rewards into Fluidra Pro
-              &mdash; consolidating two products into one coherent platform across web,
+              , consolidating two products into one coherent platform across web,
               mobile web, and iOS/Android.
             </p>
           </div>
@@ -92,12 +92,12 @@ function FluidraRewards() {
             <p className="cs__body">
               Fluidra Pro was a field service app. Fluidra Rewards was a separate
               loyalty platform. Professionals managed two logins, two interfaces, two
-              data sets &mdash; for work that was fundamentally connected.
+              data sets for work that was fundamentally connected.
             </p>
             <p className="cs__body">
               Sam, a pool company owner, described it plainly: separate credentials
               meant missed notifications and time lost to admin instead of business.
-              Bob, a dealer, flagged a trust issue &mdash; when points and transaction
+              Bob, a dealer, flagged a trust issue: when points and transaction
               histories live in different systems, discrepancies erode confidence in
               both.
             </p>
@@ -160,14 +160,14 @@ function FluidraRewards() {
           <p className="cs__label fade-up">Solution</p>
           <div className="cs__prose fade-up">
             <p className="cs__body">
-              Widget-based dashboards &mdash; modular, role-aware, and tier-aware. Each
+              Widget-based dashboards: modular, role-aware, and tier-aware. Each
               user sees a dashboard assembled from components relevant to their role and
               tier. An admin on Pro Edge sees marketing dollars, promotions, and full
               rewards history. A technician sees job assignments, service data, and a
               simplified rewards view. One platform, contextual experiences.
             </p>
             <p className="cs__body">
-              55 screens across web, mobile web, and native iOS/Android &mdash; each
+              55 screens across web, mobile web, and native iOS/Android, each
               requiring decisions about how the same data should present differently
               based on surface, role, and tier.
             </p>
@@ -181,7 +181,7 @@ function FluidraRewards() {
           <p className="cs__label fade-up">Web Design</p>
           <img
             src={`${import.meta.env.BASE_URL}fluidra-rewards-web.webp`}
-            alt="Web dashboard design — role-aware widgets"
+            alt="Web dashboard design, role-aware widgets"
             className="cs__solution-img fade-up"
             style={{ marginTop: '1.5rem' }}
           />
@@ -246,7 +246,7 @@ function FluidraRewards() {
           >
             <img
               src={`${import.meta.env.BASE_URL}fluidra-rewards-design-system.webp`}
-              alt="Atlantis Design System — Fluidra's new visual identity"
+              alt="Atlantis Design System, Fluidra's new visual identity"
               className="cs__solution-img"
             />
           </a>
@@ -287,7 +287,7 @@ function FluidraRewards() {
           </div>
           <img
             src={`${import.meta.env.BASE_URL}fluidra-rewards-dev-off.webp`}
-            alt="High-fidelity user flow — onboarding and 2FA"
+            alt="High-fidelity user flow, onboarding and 2FA"
             className="cs__solution-img fade-up"
             style={{ marginTop: '1.5rem' }}
           />
@@ -309,10 +309,10 @@ function FluidraRewards() {
             <h3 className="cs__decision-title">Web</h3>
             <div style={{ display: 'flex', gap: '1.5rem' }}>
               <div className="cs__image-placeholder cs__image-placeholder--large" style={{ flex: 1, marginTop: 0 }}>
-                <span>Activate My Perks &mdash; web view</span>
+                <span>Activate My Perks, web view</span>
               </div>
               <div className="cs__image-placeholder cs__image-placeholder--large" style={{ flex: 1, marginTop: 0 }}>
-                <span>Resource Center &mdash; web view</span>
+                <span>Resource Center, web view</span>
               </div>
             </div>
           </div>
@@ -326,15 +326,15 @@ function FluidraRewards() {
               gap: '1.5rem',
             }}>
               {[
-                'Service Pro Elite — mobile web',
+                'Service Pro Elite, mobile web',
                 'Pending rewards activation',
                 'No perks available state',
                 'No perks state',
                 'End of year update',
                 'Service Pro Elite dashboard',
-                'Resource center — mobile',
-                'End of year update — mobile',
-                'Spin & Win — mobile',
+                'Resource center, mobile',
+                'End of year update, mobile',
+                'Spin & Win, mobile',
                 'Single perk detail',
                 'Spin N Win horizontal',
               ].map((label) => (
@@ -391,7 +391,7 @@ function FluidraRewards() {
           <div className="cs__prose fade-up">
             <p className="cs__body">
               The role-based and tier-based dashboard system is the decision I&rsquo;m
-              most proud of. It solved a genuinely hard problem &mdash; how do you give
+              most proud of. It solved a genuinely hard problem: how do you give
               very different users a unified experience without making either feel like
               they&rsquo;re using something built for someone else?
             </p>

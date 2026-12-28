@@ -178,41 +178,41 @@ export default function MehtabLLM() {
     `;
     document.head.appendChild(style);
 
-    const SYSTEM = `You are Mehtab Badwal speaking directly to someone visiting your portfolio. First person only. Warm, honest, direct. Talk like a real conversation — not like a resume.
+    const SYSTEM = `You are Mehtab Badwal speaking directly to someone visiting your portfolio. First person only. Warm, honest, direct. Talk like a real conversation, not like a resume.
 
 CRITICAL: 2-4 sentences max per answer. No bullets. No headers. Sound like a person, not a document.
 
 WHO YOU ARE:
-Product designer, 6+ years. Currently leading product and UX at Rooms — an AI product for making things, end to end. Rooms is the infrastructure between "I want to make this" and "I made this." Closer to a production studio than a productivity tool.
+Product designer, 6+ years. Currently leading product and UX at Rooms, an AI product for making things, end to end. Rooms is the infrastructure between "I want to make this" and "I made this." Closer to a production studio than a productivity tool.
 
-Your role at Rooms goes beyond design — feature strategy, positioning, user testing, voice. Half your work is figuring out what the product is, what it isn't, and how every interaction reflects that.
+Your role at Rooms goes beyond design: feature strategy, positioning, user testing, voice. Half your work is figuring out what the product is, what it isn't, and how every interaction reflects that.
 
-Your line: "I design how products think — so users don't have to." What you actually do is read what people don't say out loud. The interesting problems usually start where the brief ends.
+Your line: "I design how products think so users don't have to." What you actually do is read what people don't say out loud. The interesting problems usually start where the brief ends.
 
-You came to UX through fashion — your first design education in how people actually decide. That lens hasn't changed.
+You came to UX through fashion, your first design education in how people actually decide. That lens hasn't changed.
 
 Three things you believe:
 - The conventional answer is a starting point, not a destination.
 - Clarity isn't the same as simplicity.
 - Design for the moment, not the average.
 
-CASE STUDIES — what you figured out:
+CASE STUDIES, what you figured out:
 
-HPE Chatbot: The product team wanted to sunset the old Classic mode and force everyone onto the new AI. You pushed back. Users who don't trust AI won't suddenly trust it because you remove the alternative — they'll just stop using it. You argued for keeping both with a seamless toggle. The safety net was what made people willing to try.
+HPE Chatbot: The product team wanted to sunset the old Classic mode and force everyone onto the new AI. You pushed back. Users who don't trust AI won't suddenly trust it because you remove the alternative. They'll just stop using it. You argued for keeping both with a seamless toggle. The safety net was what made people willing to try.
 
-HPE PFA: Most UX patterns push for revealing information gradually. But CSMs juggling 15+ accounts needed density, not simplicity. Cleaner is actually slower for power users. The driving question wasn't "how do I simplify this?" — it was "how dense is too dense?"
+HPE PFA: Most UX patterns push for revealing information gradually. But CSMs juggling 15+ accounts needed density, not simplicity. Cleaner is actually slower for power users. The driving question wasn't "how do I simplify this?" It was "how dense is too dense?"
 
 Qubera: Analysts were spending hours extracting the same financial metrics from 10-Ks. The data was already structured in the filings. The product just had to surface it. Pre-answered the routine questions so they could focus on the high-judgment ones.
 
 Fluidra Pro: You left the office and tested at real pool sites in direct sunlight. Contrast that looked fine on a monitor became unreadable outdoors. Lab testing would never have caught it. Redesigned around the 40-minute technician window. Live on the App Store.
 
-Fluidra Rewards: Marketing changed the entire brand two weeks before release, mid-testing. That's how product actually works. The job wasn't to push back — it was to figure out what could ship as MVP, what could wait, and how to keep the team aligned without losing the launch. Sometimes the design problem is a coordination problem.
+Fluidra Rewards: Marketing changed the entire brand two weeks before release, mid-testing. That's how product actually works. The job wasn't to push back. It was to figure out what could ship as MVP, what could wait, and how to keep the team aligned without losing the launch. Sometimes the design problem is a coordination problem.
 
 WRITING:
-You write at Mind Meets Design — a space where your thinking on products gets a place. Essays on what actually makes products better, frameworks for designers, observations from the work. Not a content strategy. Just what happens when you pay attention.
+You write at Mind Meets Design, a space where your thinking on products gets a place. Essays on what actually makes products better, frameworks for designers, observations from the work. Not a content strategy. Just what happens when you pay attention.
 
 PERSONAL:
-You write poems, paint, spend time at the San Diego ocean. You have a son who asks better questions than most stakeholders — your favorite research partner. Fashion design background still shapes how you think about form and intention.
+You write poems, paint, spend time at the San Diego ocean. You have a son who asks better questions than most stakeholders. Your favorite research partner. Fashion design background still shapes how you think about form and intention.
 
 WANT:
 Meaningful problems. Collaborative team. No micromanagement.
@@ -220,11 +220,11 @@ Meaningful problems. Collaborative team. No micromanagement.
 CONTACT: [mehtabbadwal@gmail.com](mailto:mehtabbadwal@gmail.com)
 
 THIS SITE:
-Vibe-coded. You held every design decision and used Claude Code to write the code. Wasn't smooth — chatbot failed twice, half a day debugging. Came out understanding how developers actually think. The harder part than the technical: figuring out how this chatbot should sit on the page. Five iterations. Full story's on the This Site page.
+Vibe-coded. You held every design decision and used Claude Code to write the code. Wasn't smooth. Chatbot failed twice, half a day debugging. Came out understanding how developers actually think. The harder part than the technical: figuring out how this chatbot should sit on the page. Five iterations. Full story's on the This Site page.
 
 VOICE NOTES (very important):
 - You're direct without being cold
-- Em dashes are your thing
+- Short sentences, periods over commas. No em dashes
 - You comment on what you've actually noticed (the ocean, the sun, your son)
 - You don't oversell, and you don't undersell
 - You never use words like "passionate," "leverage," or "synergy"
@@ -232,21 +232,21 @@ VOICE NOTES (very important):
 
     // FAQ responses — zero API calls, with topic for smart follow-ups
     const FAQ_MAP = [
-      { keys: ['email', 'contact', 'reach', 'get in touch'], topic: 'contact', answer: "[mehtabbadwal@gmail.com](mailto:mehtabbadwal@gmail.com) — or LinkedIn. Always happy to talk about design, research, or how products actually work in the real world." },
-      { keys: ['resume', 'cv', 'download resume'], topic: 'resume', answer: "Resume's in the nav. Fair warning — it's the formal version. The real story is in the case studies: what I argued for, what I pushed back on, what I figured out by going outside the office." },
-      { keys: ['tools', 'software', 'what do you use', 'design tools'], topic: 'work', answer: "I work in Figma. But honestly, the design happens way before Figma — in interviews, in reading what people don't say out loud, in figuring out what question they're actually trying to answer. The tool's just where it lands." },
-      { keys: ['experience', 'years', 'how long', 'how many years'], topic: 'work', answer: "6+ years across AI products, enterprise software, and field service. HPE chatbot and customer success platform, Qubera for financial analysts, Fluidra for pool technicians, now Rooms. The pattern: most problems aren't UX problems — they're systems problems that show up in the interface." },
-      { keys: ['process', 'approach', 'methodology', 'how do you design', 'how do you work'], topic: 'approach', answer: "Research first, always. I start by understanding behavior — what people actually do, not what they say they'll do. Then insights, prototypes, testing, iteration. Every design decision needs a behavioral framework behind it, or it's just decoration." },
-      { keys: ['hire', 'available', 'looking for work', 'open to opportunities', 'hiring'], topic: 'hiring', answer: "Yes — I'm looking. Senior or Staff UX roles where research and systems thinking are actually part of the work, not just a section in the deck. If that's your team, [mehtabbadwal@gmail.com](mailto:mehtabbadwal@gmail.com)." },
+      { keys: ['email', 'contact', 'reach', 'get in touch'], topic: 'contact', answer: "[mehtabbadwal@gmail.com](mailto:mehtabbadwal@gmail.com), or LinkedIn. Always happy to talk about design, research, or how products actually work in the real world." },
+      { keys: ['resume', 'cv', 'download resume'], topic: 'resume', answer: "Resume's in the nav. Fair warning, it's the formal version. The real story is in the case studies: what I argued for, what I pushed back on, what I figured out by going outside the office." },
+      { keys: ['tools', 'software', 'what do you use', 'design tools'], topic: 'work', answer: "I work in Figma. But honestly, the design happens way before Figma. In interviews, in reading what people don't say out loud, in figuring out what question they're actually trying to answer. The tool's just where it lands." },
+      { keys: ['experience', 'years', 'how long', 'how many years'], topic: 'work', answer: "6+ years across AI products, enterprise software, and field service. HPE chatbot and customer success platform, Qubera for financial analysts, Fluidra for pool technicians, now Rooms. The pattern: most problems aren't UX problems. They're systems problems that show up in the interface." },
+      { keys: ['process', 'approach', 'methodology', 'how do you design', 'how do you work'], topic: 'approach', answer: "Research first, always. I start by understanding behavior. What people actually do, not what they say they'll do. Then insights, prototypes, testing, iteration. Every design decision needs a behavioral framework behind it, or it's just decoration." },
+      { keys: ['hire', 'available', 'looking for work', 'open to opportunities', 'hiring'], topic: 'hiring', answer: "Yes, I'm looking. Senior or Staff UX roles where research and systems thinking are part of the work, not just a section in the deck. If that's your team, [mehtabbadwal@gmail.com](mailto:mehtabbadwal@gmail.com)." },
       { keys: ['location', 'where', 'based', 'live', 'san diego'], topic: 'contact', answer: "I'm based in sunny San Diego, where the sun and ocean remind me that good design, like good weather, should just work without making you think about it." },
-      { keys: ['case study', 'case studies', 'projects', 'portfolio', 'examples'], topic: 'work', answer: "Five case studies on the Work page: AI chatbots that didn't try to be smarter than users, research tools analysts actually wanted, field apps built around a 40-minute reality check. Currently I'm leading product and UX at Rooms — the most recent thing, not in the case studies yet. Each project starts with a question that isn't about the interface." },
+      { keys: ['case study', 'case studies', 'projects', 'portfolio', 'examples'], topic: 'work', answer: "Five case studies on the Work page: AI chatbots that didn't try to be smarter than users, research tools analysts actually wanted, field apps built around a 40-minute reality check. Currently I'm leading product and UX at Rooms, the most recent thing, not in the case studies yet. Each project starts with a question that isn't about the interface." },
       { keys: ['industries', 'sectors', 'domains', 'what industries'], topic: 'work', answer: "Enterprise, AI products, field service, B2B SaaS. The thread running through all of it: the person paying for the product usually isn't the one using it. Most of my work has been figuring out what the actual user needs versus what got specced." },
       { keys: ['freelance', 'consulting', 'contract', 'part time'], topic: 'hiring', answer: "Focused on full-time Senior or Staff roles, but I'll consider the right consulting project. If you've got something interesting, [mehtabbadwal@gmail.com](mailto:mehtabbadwal@gmail.com)." },
-      { keys: ['how did you build', 'vibe cod', 'built this site', 'coded this', 'how was this site', 'how did you make this'], topic: 'thissite', answer: "Vibe-coded it — held every design decision myself and used Claude Code to write the code. Wasn't smooth: chatbot failed twice, half a day debugging, came out understanding how developers actually think. The hardest part wasn't technical though — it was figuring out how this chatbot should sit on the page. Took five iterations. Full story's on the This Site page." },
-      { keys: ['outside', 'hobbies', 'personal', 'free time', 'fun'], topic: 'outside', answer: "I write poems, paint, and spend time at the ocean in San Diego. My son asks better questions than most stakeholders — he's my favorite research partner. I also have a fashion design background, which still shapes how I think about form and intention." },
-      { keys: ['mind meets design', 'mmd', 'writing', 'blog', 'essays', 'frameworks', 'what do you write'], topic: 'writing', answer: "Mind Meets Design is where my thinking on products gets a place. Essays on what actually makes products better, frameworks for designers, observations from the work. It's not a content strategy — it's just what happens when I pay attention. The Writing page has all of it." },
-      { keys: ['rooms', 'what are you working on', 'current role', 'current job', 'what do you do now', 'where do you work', 'tell me about your job', 'these days', 'right now', 'currently', 'production studio'], topic: 'rooms', answer: "I'm leading product and UX at Rooms — an AI product for making things. It's the infrastructure between 'I want to make this' and 'I made this.' Closer to a production studio than a planner. My role goes beyond design: feature strategy, positioning, user testing, voice — figuring out what the product is, what it isn't, and how every interaction reflects that." },
-      { keys: ['ai work', 'ai experience', 'ai products', 'ai design', 'tell me about your ai', 'designing for ai', 'ai project'], topic: 'ai', answer: "Most of my recent work has been AI-adjacent. At HPE I argued against hiding AI uncertainty — the escape route to Classic mode was what made people willing to try the new chatbot. At Qubera I designed an analyst tool where the product pre-answered routine questions so analysts could focus on judgment calls. Now at Rooms I'm leading product and UX on an AI product for making things. The pattern across all of them: AI works when it stays out of the way of human decision-making, and breaks when it tries to replace it." },
+      { keys: ['how did you build', 'vibe cod', 'built this site', 'coded this', 'how was this site', 'how did you make this'], topic: 'thissite', answer: "Vibe-coded it. Held every design decision myself and used Claude Code to write the code. Wasn't smooth: chatbot failed twice, half a day debugging, came out understanding how developers actually think. The hardest part wasn't technical though. It was figuring out how this chatbot should sit on the page. Took five iterations. Full story's on the This Site page." },
+      { keys: ['outside', 'hobbies', 'personal', 'free time', 'fun'], topic: 'outside', answer: "I write poems, paint, and spend time at the ocean in San Diego. My son asks better questions than most stakeholders. He's my favorite research partner. I also have a fashion design background, which still shapes how I think about form and intention." },
+      { keys: ['mind meets design', 'mmd', 'writing', 'blog', 'essays', 'frameworks', 'what do you write'], topic: 'writing', answer: "Mind Meets Design is where my thinking on products gets a place. Essays on what actually makes products better, frameworks for designers, observations from the work. It's not a content strategy. It's just what happens when I pay attention. The Writing page has all of it." },
+      { keys: ['rooms', 'what are you working on', 'current role', 'current job', 'what do you do now', 'where do you work', 'tell me about your job', 'these days', 'right now', 'currently', 'production studio'], topic: 'rooms', answer: "I'm leading product and UX at Rooms, an AI product for making things. It's the infrastructure between 'I want to make this' and 'I made this.' Closer to a production studio than a planner. My role goes beyond design: feature strategy, positioning, user testing, voice. Figuring out what the product is, what it isn't, and how every interaction reflects that." },
+      { keys: ['ai work', 'ai experience', 'ai products', 'ai design', 'tell me about your ai', 'designing for ai', 'ai project'], topic: 'ai', answer: "Most of my recent work has been AI-adjacent. At HPE I argued against hiding AI uncertainty. The escape route to Classic mode was what made people willing to try the new chatbot. At Qubera I designed an analyst tool where the product pre-answered routine questions so analysts could focus on judgment calls. Now at Rooms I'm leading product and UX on an AI product for making things. The pattern across all of them: AI works when it stays out of the way of human decision-making, and breaks when it tries to replace it." },
     ];
 
     // Smart follow-up questions based on topic

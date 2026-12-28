@@ -25,7 +25,7 @@ function HPEPFA() {
             <h1 className="cs__hero-title">HPE Premium Account Family</h1>
             <p className="cs__hero-subtitle">
               A CSM once told me she kept 7 browser tabs open just to answer one
-              customer question. I designed a tool that eliminated those tabs &mdash;
+              customer question. I designed a tool that eliminated those tabs,
               reducing navigation by 75% by doing something that felt wrong at first:
               giving power users more information, not less.
             </p>
@@ -86,7 +86,7 @@ function HPEPFA() {
             <p className="cs__body">
               A CSM managing a customer with 15 accounts across 3 regions had to open
               15+ different screens just to get a complete picture. Then do it again the
-              next day. The system had no unified layer &mdash; CSMs navigated individual
+              next day. The system had no unified layer. CSMs navigated individual
               account pages with no way to group or view related accounts together. They
               tracked relationships in spreadsheets outside the system entirely.
             </p>
@@ -115,7 +115,7 @@ function HPEPFA() {
           <p className="cs__label fade-up">Users</p>
           <div className="cs__prose fade-up">
             <p className="cs__body">
-              Customer Success Managers and NSP Superusers &mdash; highly technical
+              Customer Success Managers and NSP Superusers, highly technical
               professionals managing enterprise relationships worth millions, handling
               5&ndash;20+ premium accounts per customer.
             </p>
@@ -123,8 +123,8 @@ function HPEPFA() {
               The insight that changed my approach: these users don&rsquo;t need
               simplified interfaces. What looks &ldquo;clean and minimal&rdquo; is
               actually slower for them. They want everything visible so they can move
-              fast. That meant the standard UX playbook &mdash; progressive disclosure,
-              cards, simplified views &mdash; was exactly wrong for this context.
+              fast. That meant the standard UX playbook (progressive disclosure,
+              cards, simplified views) was exactly wrong for this context.
             </p>
           </div>
         </div>
@@ -139,7 +139,7 @@ function HPEPFA() {
               Most UX patterns push for interfaces that reveal information gradually.
               But CSMs needed to see account hierarchies, relationships, statuses, and
               metadata all at once to make informed decisions quickly. Simplifying the
-              interface wouldn&rsquo;t help them &mdash; it would just add clicks
+              interface wouldn&rsquo;t help them. It would just add clicks
               between them and the information they already knew they needed.
             </p>
             <p className="cs__body cs__body--emphasis">
@@ -160,7 +160,7 @@ function HPEPFA() {
           </div>
 
           <div className="cs__decision-block fade-up">
-            <h3 className="cs__decision-title">Version 1 &mdash; Too simple.</h3>
+            <h3 className="cs__decision-title">Version 1: Too simple.</h3>
             <p className="cs__body">
               Clean card-based layout following standard dashboard patterns. CSMs still
               had to click into each card to see basic information. Quick checks became
@@ -169,13 +169,13 @@ function HPEPFA() {
             </p>
             <img
               src={`${import.meta.env.BASE_URL}pfa-version-one.svg`}
-              alt="Version 1 — Card-based layout (too simple)"
+              alt="Version 1, card-based layout (too simple)"
               className="cs__solution-img"
             />
           </div>
 
           <div className="cs__decision-block fade-up">
-            <h3 className="cs__decision-title">Version 2 &mdash; Too dense.</h3>
+            <h3 className="cs__decision-title">Version 2: Too dense.</h3>
             <p className="cs__body">
               Everything visible at once. Maximum information density. The first time I
               showed it to the team, I got concerned looks. Even technical users found
@@ -183,7 +183,7 @@ function HPEPFA() {
             </p>
             <img
               src={`${import.meta.env.BASE_URL}pfa-version-two.svg`}
-              alt="Version 2 — Maximum density (too overwhelming)"
+              alt="Version 2, maximum density (too overwhelming)"
               className="cs__solution-img"
             />
           </div>
@@ -213,7 +213,7 @@ function HPEPFA() {
             </p>
             <img
               src={`${import.meta.env.BASE_URL}pfa-dashboard.svg`}
-              alt="Family dashboard — all accounts in one view"
+              alt="Family dashboard, all accounts in one view"
               className="cs__solution-img"
             />
           </div>
@@ -223,12 +223,12 @@ function HPEPFA() {
             <h3 className="cs__decision-title">Smart Root Account Selection</h3>
             <p className="cs__body">
               With 10,000+ root accounts in the system, showing everything at once would
-              crash it. CSMs select one root account at a time &mdash; keeping focus on
+              crash it. CSMs select one root account at a time, keeping focus on
               one customer while keeping the interface fast.
             </p>
             <img
               src={`${import.meta.env.BASE_URL}pfa-empty-state.svg`}
-              alt="No root account selected — empty state"
+              alt="No root account selected, empty state"
               className="cs__solution-img"
               style={{ marginTop: '1.5rem' }}
             />
@@ -239,13 +239,13 @@ function HPEPFA() {
             </div>
             <img
               src={`${import.meta.env.BASE_URL}pfa-no-families.svg`}
-              alt="Root account selected — no families yet"
+              alt="Root account selected, no families yet"
               className="cs__solution-img"
               style={{ marginTop: '2rem' }}
             />
             <img
               src={`${import.meta.env.BASE_URL}pfa-manage-view.svg`}
-              alt="Root account with families — manage view"
+              alt="Root account with families, manage view"
               className="cs__solution-img"
               style={{ marginTop: '2rem' }}
             />
@@ -257,11 +257,11 @@ function HPEPFA() {
             <p className="cs__body">
               Three steps: name the family and select service level, multi-select child
               accounts, add optional details. System auto-generates the Engagement ID.
-              No overwhelming forms &mdash; just what&rsquo;s needed to get started.
+              No overwhelming forms, just what&rsquo;s needed to get started.
             </p>
             <img
               src={`${import.meta.env.BASE_URL}pfa-family-creation.svg`}
-              alt="Family creation flow — 3 simple steps"
+              alt="Family creation flow, 3 simple steps"
               className="cs__solution-img"
             />
           </div>
@@ -271,12 +271,12 @@ function HPEPFA() {
             <h3 className="cs__decision-title">Family Settings</h3>
             <p className="cs__body">
               Detailed management for editing configurations, updating account
-              relationships, and managing engagement parameters &mdash; all in one
+              relationships, and managing engagement parameters, all in one
               place.
             </p>
             <img
               src={`${import.meta.env.BASE_URL}pfa-family-settings.webp`}
-              alt="Family settings — detailed configuration panel"
+              alt="Family settings, detailed configuration panel"
               className="cs__solution-img"
             />
           </div>
@@ -289,7 +289,7 @@ function HPEPFA() {
           <p className="cs__label fade-up">Validation</p>
           <div className="cs__prose fade-up">
             <p className="cs__body">
-              I ran UAT with CSMs before launch &mdash; not just to catch bugs, but to
+              I ran UAT with CSMs before launch, not just to catch bugs, but to
               validate whether information-dense was actually the right direction. It
               was. CSMs consistently preferred seeing more upfront over clicking through
               multiple screens daily.
@@ -314,7 +314,7 @@ function HPEPFA() {
           <div className="cs__prose fade-up">
             <p className="cs__body">
               Pushing back on best practices felt risky. Dense interfaces aren&rsquo;t
-              what you typically see in portfolio case studies &mdash; or in UX
+              what you typically see in portfolio case studies or in UX
               guidelines. But I&rsquo;d spent enough time with CSMs to know that what
               they needed was efficiency, not simplicity. For experienced users dealing
               with genuinely complex work, a comprehensive view creates less friction
@@ -323,7 +323,7 @@ function HPEPFA() {
             <p className="cs__body">
               What I&rsquo;d do differently: establish baseline click metrics before
               design, not after. And run a diary study to quantify context-switching
-              costs upfront &mdash; that data would have made the case for the dense
+              costs upfront. That data would have made the case for the dense
               approach much faster with stakeholders.
             </p>
             <p className="cs__body cs__body--emphasis">

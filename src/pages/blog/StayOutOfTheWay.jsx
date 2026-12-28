@@ -29,7 +29,7 @@ function StayOutOfTheWay() {
       </Paragraph>
 
       <Paragraph>
-        I opened the app and started typing. The results came up &mdash; but something
+        I opened the app and started typing. The results came up, but something
         was off. I was seeing regular Amazon items, not Amazon Fresh items. I stared at
         the screen for a second. Where&rsquo;s Amazon Fresh? How do I switch to just
         Fresh?
@@ -37,8 +37,8 @@ function StayOutOfTheWay() {
 
       <Paragraph>
         Turns out, Amazon had tucked Amazon Fresh inside a horizontal scroll bar at the
-        top of the screen. A scroll bar. With everything in it &mdash; Amazon Fresh,
-        Whole Foods, the main Amazon store &mdash; all sitting in a little carousel that
+        top of the screen. A scroll bar. With everything in it: Amazon Fresh,
+        Whole Foods, the main Amazon store, all sitting in a little carousel that
         you&rsquo;d only find if you knew to look for it. I had to scroll sideways just
         to get to the thing I came for.
       </Paragraph>
@@ -73,7 +73,7 @@ function StayOutOfTheWay() {
       <Paragraph>
         There are times when I&rsquo;m open to suggestions. Because let&rsquo;s be real
         sometimes these suggestions turn out to be helpful. Times when showing me Amazon
-        Store options alongside Amazon Fresh options makes sense &mdash; I&rsquo;m
+        Store options alongside Amazon Fresh options makes sense. I&rsquo;m
         browsing, I&rsquo;m comparing, I&rsquo;m open to being nudged somewhere new.
         But there are also times when I have already decided what I want to do. At that
         point I&rsquo;m not exploring. I already decided and I don&rsquo;t want the
@@ -81,8 +81,8 @@ function StayOutOfTheWay() {
       </Paragraph>
 
       <PullQuote>
-        That was the usability problem. I didn&rsquo;t want Amazon to decide for me
-        &mdash; I already knew what I wanted. All I wanted to do was execute what I had
+        That was the usability problem. I didn&rsquo;t want Amazon to decide for me.
+        I already knew what I wanted. All I wanted to do was execute what I had
         already decided.
       </PullQuote>
 
@@ -100,7 +100,7 @@ function StayOutOfTheWay() {
       <Paragraph>
         The question is with consolidated platforms and features does the system
         understand the intent clearly and quickly? Once I know what I want to do, the
-        system should know it too &mdash; or at least pick up on it fast enough. If a
+        system should know it too, or at least pick up on it fast enough. If a
         user is typing &ldquo;milk&rdquo; at 7:12 p.m. with a child in the bathtub, the
         system should probably know that this user needs Amazon Fresh or at least make it
         easy enough for the user to switch mode.
@@ -108,14 +108,14 @@ function StayOutOfTheWay() {
 
       <Paragraph>
         I&rsquo;m not saying the system needs to know everything about me. But it should
-        learn. It needs to recognize when I&rsquo;ve already decided what I want
-        &mdash; versus when I actually need the system to help me decide. That&rsquo;s a
+        learn. It needs to recognize when I&rsquo;ve already decided what I want,
+        versus when I actually need the system to help me decide. That&rsquo;s a
         very specific thing. And it&rsquo;s a solvable thing.
       </Paragraph>
 
       <PullQuote>
-        If a platform is more consolidated &mdash; if it&rsquo;s housing Amazon Fresh
-        and Whole Foods and the main store all under one roof &mdash; it has more
+        If a platform is more consolidated, if it&rsquo;s housing Amazon Fresh
+        and Whole Foods and the main store all under one roof, it has more
         responsibility to understand the intent of the user early enough to avoid that
         confusion and frustration.
       </PullQuote>
@@ -126,7 +126,7 @@ function StayOutOfTheWay() {
 
       <Paragraph>
         Design shouldn&rsquo;t assume how much time a person has. It should adapt to the
-        fact that the answer changes moment to moment &mdash; sometimes even mid-bath.
+        fact that the answer changes moment to moment. Sometimes even mid-bath.
       </Paragraph>
     </BlogPost>
   );

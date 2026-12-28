@@ -33,14 +33,14 @@ function About() {
           <div className="about__opening">
             <div className="about__opening-content">
               <p className="about__opening-subhead fade-up">
-                Fashion was my first design education &mdash;{' '}
+                Fashion was my first design education,{' '}
                 <span className="about__opening-subhead--accent">
                   and my first lesson in how people actually decide.
                 </span>
               </p>
               <p className="about__opening-body fade-up">
-                Before UX, I worked in fashion. The technical part &mdash; pattern-making,
-                production &mdash; mattered. But the part that stayed with me was watching{' '}
+                Before UX, I worked in fashion. The technical part (pattern-making,
+                production) mattered. But the part that stayed with me was watching{' '}
                 <strong>how people relate to what they put on themselves.</strong>{' '}
                 What they reach for when they&rsquo;re nervous. What they avoid when they
                 don&rsquo;t want to be seen. The gap between who they&rsquo;re trying to
@@ -82,7 +82,7 @@ function About() {
               </h2>
               <p className="about__think-body">
                 Most design briefs ask for an interface. The interesting work is
-                figuring out what&rsquo;s actually getting in the way &mdash; what
+                figuring out what&rsquo;s actually getting in the way. What
                 people are working around, what they&rsquo;ve stopped expecting,
                 what they&rsquo;re not telling each other.
               </p>
@@ -196,7 +196,7 @@ function About() {
               <p className="about__outside-body">
                 I have a child who asks{' '}
                 <strong>better questions than most stakeholders.</strong>{' '}
-                I make things &mdash; essays at{' '}
+                I make things: essays at{' '}
                 <a href="/writing" className="about__outside-link">Mind Meets Design</a>,
                 small design objects on{' '}
                 <a href="https://memoirsofmehtab.etsy.com" target="_blank" rel="noopener noreferrer" className="about__outside-link">Etsy</a>,

@@ -14,7 +14,7 @@ function TheWeightOfChoice() {
       }}
     >
       <Paragraph>
-        When too many options make users freeze &mdash; and how thoughtful design can
+        When too many options make users freeze, and how thoughtful design can
         bring them back to flow.
       </Paragraph>
 
@@ -29,7 +29,7 @@ function TheWeightOfChoice() {
       </Paragraph>
 
       <Paragraph>
-        It&rsquo;s not just bad UX &mdash; it&rsquo;s a clash between how our ancient
+        It&rsquo;s not just bad UX. It&rsquo;s a clash between how our ancient
         brains handle choice and how modern interfaces present them. The challenge
         isn&rsquo;t only the number of options, but how significant each choice feels.
       </Paragraph>
@@ -44,14 +44,14 @@ function TheWeightOfChoice() {
       </Paragraph>
 
       <Paragraph>
-        On Netflix, picking a movie often means investing two hours &mdash; so
+        On Netflix, picking a movie often means investing two hours, so
         there&rsquo;s a real fear of choosing &ldquo;wrong.&rdquo; This increases
         indecision because the perceived cost of making a bad choice is high.
       </Paragraph>
 
       <Paragraph>
         Contrast that with Spotify: If you pick a song you don&rsquo;t like, you can
-        skip it instantly and try another &mdash; no big deal. The consequence is
+        skip it instantly and try another. No big deal. The consequence is
         small, the risk is low, and choices feel lightweight and playful.
         Spotify&rsquo;s design lets users explore, knowing they can easily undo
         choices.
@@ -62,7 +62,7 @@ function TheWeightOfChoice() {
       </SectionBreak>
 
       <Paragraph>
-        When making a decision &mdash; big or small &mdash; your brain lights up the
+        When making a decision, big or small, your brain lights up the
         same areas as when you experience pain. Decision fatigue isn&rsquo;t just being
         tired; it&rsquo;s your brain burning resources to weigh outcomes. And when the
         stakes seem higher (like a long movie), anxiety ramps up even more.
@@ -106,8 +106,8 @@ function TheWeightOfChoice() {
       <Paragraph>
         FOMO Paralysis: Fear of missing out, made worse when you can&rsquo;t undo a
         choice. On Netflix, you spend ages searching for the &ldquo;perfect&rdquo;
-        movie because time invested is big. On Spotify, there&rsquo;s no worries
-        &mdash; just skip or replay anything you want.
+        movie because time invested is big. On Spotify, there&rsquo;s no worries.
+        Just skip or replay anything you want.
       </Paragraph>
 
       <Paragraph>
@@ -126,7 +126,7 @@ function TheWeightOfChoice() {
       </Paragraph>
 
       <Paragraph>
-        Spotify shows how choices can be playful and low-pressure &mdash; even with
+        Spotify shows how choices can be playful and low-pressure, even with
         plenty of options. For high-stakes platforms like Netflix, supporting feedback,
         personalization, and reversible decisions can reduce anxiety linked to time
         investment.
@@ -145,7 +145,7 @@ function TheWeightOfChoice() {
       </Paragraph>
 
       <Paragraph>
-        Maintain momentum: Keep users in flow &mdash; don&rsquo;t interrupt with tough
+        Maintain momentum: Keep users in flow. Don&rsquo;t interrupt with tough
         decisions.
       </Paragraph>
 
@@ -164,7 +164,7 @@ function TheWeightOfChoice() {
       </Paragraph>
 
       <PullQuote>
-        In the end, great design isn&rsquo;t about removing choice &mdash; it&rsquo;s
+        In the end, great design isn&rsquo;t about removing choice. It&rsquo;s
         about removing fear from choice.
       </PullQuote>
 
@@ -175,8 +175,8 @@ function TheWeightOfChoice() {
       </Paragraph>
 
       <Paragraph>
-        So the next time you design a flow, ask yourself: Are you designing choice
-        &mdash; or anxiety?
+        So the next time you design a flow, ask yourself: Are you designing choice,
+        or anxiety?
       </Paragraph>
     </BlogPost>
   );

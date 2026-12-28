@@ -27,8 +27,8 @@ function Contact() {
 
             <p className="contact__paragraph">
               The best conversations I have aren&rsquo;t about deliverables.
-              They&rsquo;re about <strong>the problem underneath the brief</strong> &mdash;
-              the part that doesn&rsquo;t have a name yet, the part that&rsquo;s been bothering
+              They&rsquo;re about <strong>the problem underneath the brief</strong>.
+              The part that doesn&rsquo;t have a name yet. The part that&rsquo;s been bothering
               someone on the team for months.
             </p>
 
@@ -60,7 +60,7 @@ function Contact() {
 
             {/* Primary email card */}
             <a href="mailto:mehtabbadwal@gmail.com" className="contact__primary">
-              <span className="contact__primary-label">Email &mdash; the best way</span>
+              <span className="contact__primary-label">Email, the best way</span>
               <span className="contact__primary-email">mehtabbadwal@gmail.com</span>
               <span className="contact__primary-cta">
                 Send a note <span className="contact__primary-arrow" aria-hidden="true">&rarr;</span>

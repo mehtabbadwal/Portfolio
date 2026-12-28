@@ -19,7 +19,7 @@ function WhenAIShiftsControl() {
     >
       <Paragraph>
         As AI becomes more embedded in everyday products, something subtle changes in
-        the user experience &mdash; often without being explicitly designed for.
+        the user experience, often without being explicitly designed for.
       </Paragraph>
 
       <Paragraph>
@@ -51,7 +51,7 @@ function WhenAIShiftsControl() {
       </Paragraph>
 
       <Paragraph>
-        There&rsquo;s a concept called locus of control &mdash; the sense of whether
+        There&rsquo;s a concept called locus of control, the sense of whether
         outcomes are driven by our own actions or by external forces. When users feel in
         control, they tend to feel more engaged, more responsible, and more satisfied
         with outcomes.
@@ -64,7 +64,7 @@ function WhenAIShiftsControl() {
 
       <Paragraph>
         When systems always &ldquo;know better,&rdquo; users begin to trust the system
-        instead of their own reasoning. That can feel efficient &mdash; until something
+        instead of their own reasoning. That can feel efficient. Until something
         goes wrong.
       </Paragraph>
 
@@ -76,7 +76,7 @@ function WhenAIShiftsControl() {
 
       <Paragraph>
         This shows up in the data, too. When users feel powerless, they don&rsquo;t
-        leave immediately &mdash; they just stop caring. Engagement drops. They use
+        leave immediately. They just stop caring. Engagement drops. They use
         features less. They switch to competitors when something better appears, because
         there&rsquo;s no sense of investment or ownership.
       </Paragraph>
@@ -88,8 +88,8 @@ function WhenAIShiftsControl() {
 
       <Paragraph>
         People want to feel involved in decisions that affect them. They want to
-        understand why something is happening. And they want the option to disagree
-        &mdash; even if they don&rsquo;t use it often.
+        understand why something is happening. And they want the option to disagree,
+        even if they don&rsquo;t use it often.
       </Paragraph>
 
       <SectionBreak>
@@ -102,7 +102,7 @@ function WhenAIShiftsControl() {
       </Paragraph>
 
       <Paragraph>
-        If the answer is &ldquo;nothing much&rdquo; &mdash; automate it. Suggesting a
+        If the answer is &ldquo;nothing much,&rdquo; automate it. Suggesting a
         playlist? Fine. The stakes are low.
       </Paragraph>
 
@@ -120,7 +120,7 @@ function WhenAIShiftsControl() {
         I also look for decisions that teach something. When systems do everything,
         users stop learning. They lose skills they might need when the AI isn&rsquo;t
         available. Navigation is the obvious example, but it&rsquo;s true in creative
-        tools too &mdash; if the AI always suggests the layout, designers stop
+        tools too. If the AI always suggests the layout, designers stop
         developing their own instincts.
       </Paragraph>
 
@@ -147,7 +147,7 @@ function WhenAIShiftsControl() {
 
       <Paragraph>
         The question isn&rsquo;t whether to use AI in our products. It&rsquo;s whether
-        we&rsquo;re designing systems that still need people &mdash; not just to click
+        we&rsquo;re designing systems that still need people. Not just to click
         &ldquo;Approve,&rdquo; but to think, choose, and sometimes disagree.
       </Paragraph>
 

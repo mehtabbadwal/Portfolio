@@ -29,8 +29,8 @@ function DesigningForDignity() {
 
       <Paragraph>
         I&rsquo;ve noticed something across every healthcare product I&rsquo;ve worked
-        on: the interface isn&rsquo;t neutral. It either makes someone feel seen
-        &mdash; or it makes them feel like a number in a queue.
+        on: the interface isn&rsquo;t neutral. It either makes someone feel seen,
+        or it makes them feel like a number in a queue.
       </Paragraph>
 
       <PullQuote>
@@ -92,7 +92,7 @@ function DesigningForDignity() {
       </SectionBreak>
 
       <Paragraph>
-        There&rsquo;s a concept in psychology called cognitive load &mdash; the amount
+        There&rsquo;s a concept in psychology called cognitive load, the amount
         of mental effort required to use a system. In healthcare, that load is already
         high.
       </Paragraph>
@@ -105,8 +105,8 @@ function DesigningForDignity() {
       </Paragraph>
 
       <Paragraph>
-        If your interface adds friction on top of that &mdash; unclear language, hidden
-        costs, confusing navigation &mdash; you&rsquo;re not just creating a bad
+        If your interface adds friction on top of that (unclear language, hidden
+        costs, confusing navigation) you&rsquo;re not just creating a bad
         experience. You&rsquo;re contributing to health outcomes. Because when
         healthcare feels hard, people delay it.
       </Paragraph>
@@ -202,8 +202,8 @@ function DesigningForDignity() {
 
       <Paragraph>
         Use real language. Not &ldquo;Your claim has been adjudicated.&rdquo; Say
-        &ldquo;Your insurance approved this&rdquo; or &ldquo;Your insurance denied this
-        &mdash; here&rsquo;s why.&rdquo;
+        &ldquo;Your insurance approved this&rdquo; or &ldquo;Your insurance denied this.
+        Here&rsquo;s why.&rdquo;
       </Paragraph>
 
       <Paragraph>

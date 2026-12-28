@@ -26,7 +26,7 @@ function Qubera() {
             <p className="cs__hero-subtitle">
               Financial analysts were losing hours every night reading documents that a
               well-designed AI could summarize in seconds. I designed the end-to-end product
-              experience for Qubera &mdash; an AI-powered research tool built to cut through
+              experience for Qubera, an AI-powered research tool built to cut through
               the noise and get analysts to the insight faster.
             </p>
           </div>
@@ -77,7 +77,7 @@ function Qubera() {
           <p className="cs__label fade-up">Users</p>
           <div className="cs__prose fade-up">
             <p className="cs__body">
-              Junior to mid-senior financial analysts &mdash; the people who do the actual
+              Junior to mid-senior financial analysts, the people who do the actual
               research behind investment decisions. They spend hours, sometimes entire
               nights, reading through 10-Ks, 10-Qs, and press releases. They&rsquo;re
               working under real pressure: a company releases earnings, the market moves,
@@ -85,7 +85,7 @@ function Qubera() {
             </p>
             <p className="cs__body cs__body--emphasis">
               What surprised me during research: the bottleneck wasn&rsquo;t intelligence or
-              expertise &mdash; it was time and access. Analysts knew what questions to ask.
+              expertise. It was time and access. Analysts knew what questions to ask.
               Getting to the answers was what was consuming them.
             </p>
           </div>
@@ -98,7 +98,7 @@ function Qubera() {
           <p className="cs__label fade-up">Problem</p>
           <div className="cs__prose fade-up">
             <p className="cs__body">
-              Equity research is built on publicly available information &mdash; SEC filings,
+              Equity research is built on publicly available information: SEC filings,
               earnings reports, press releases. But accessing, parsing, and synthesizing that
               information manually takes 15+ hours per analyst per cycle. By the time an
               analyst has read everything they need, the window for timely decision-making
@@ -119,7 +119,7 @@ function Qubera() {
           <div className="cs__prose fade-up">
             <p className="cs__body">
               We were building fast. Financial institutions were already in conversation with
-              the team &mdash; during one research interview, a director told us she was
+              the team. During one research interview, a director told us she was
               waiting for the product to launch because she wanted her analysts using it
               immediately. That kind of validation accelerated everything.
             </p>
@@ -137,11 +137,11 @@ function Qubera() {
           <p className="cs__label fade-up">What I Designed</p>
 
           <div className="cs__decision-block fade-up">
-            <h3 className="cs__decision-title">Default View &mdash; Key Financial Metrics</h3>
+            <h3 className="cs__decision-title">Default View: Key Financial Metrics</h3>
             <p className="cs__body">
               When an analyst selects a company, the most critical financial numbers are
-              already there &mdash; revenue, gross profit, net income, EPS, EBITDA, free
-              cash flow, debt &mdash; automatically parsed from 10-Ks and 10-Qs. No manual
+              already there (revenue, gross profit, net income, EPS, EBITDA, free
+              cash flow, debt) automatically parsed from 10-Ks and 10-Qs. No manual
               extraction. No hunting through filings.
             </p>
             <p className="cs__body cs__body--emphasis">
@@ -157,12 +157,12 @@ function Qubera() {
           <div className="cs__decision-block fade-up">
             <h3 className="cs__decision-title">Focused Chat</h3>
             <p className="cs__body">
-              Analysts can query the AI directly, focused on specific documents &mdash; SEC
+              Analysts can query the AI directly, focused on specific documents: SEC
               filings, press releases, earnings calls. They can type a question or select
               from pre-generated prompts. The AI responds with sourced, specific answers.
             </p>
             <p className="cs__body">
-              This boosted decision-making speed by 30% &mdash; analysts could ask targeted
+              This boosted decision-making speed by 30%. Analysts could ask targeted
               questions and get targeted answers instead of reading entire documents to find
               one data point.
             </p>
@@ -174,25 +174,25 @@ function Qubera() {
           </div>
 
           <div className="cs__decision-block fade-up">
-            <h3 className="cs__decision-title">Intelligent Questions &mdash; My Proposal</h3>
+            <h3 className="cs__decision-title">Intelligent Questions: My Proposal</h3>
             <p className="cs__body">
               During research interviews, a pattern emerged: analysts ask largely the same
               set of questions about every company they cover. Revenue growth, competitive
-              positioning, key risks, guidance. The questions were consistent &mdash; only
+              positioning, key risks, guidance. The questions were consistent. Only
               the answers changed.
             </p>
             <p className="cs__body">
               I proposed the Intelligent Questions feature: when an analyst selects a
               company, a curated set of pre-answered questions is already waiting for them.
               No typing, no repetition, no cognitive overhead of deciding what to ask first.
-              More importantly, it shifts where analysts spend their mental energy &mdash;
-              routine questions are handled, so they can focus on the complex, high-judgment
+              More importantly, it shifts where analysts spend their mental energy.
+              Routine questions are handled, so they can focus on the complex, high-judgment
               questions that actually require their expertise.
             </p>
             <p className="cs__body">
               The MVP delivered a standard set of IQ questions for every company. The roadmap
               included a future version where analysts could build and save their own
-              personalized question sets &mdash; we designed for that extensibility even
+              personalized question sets. We designed for that extensibility even
               though we didn&rsquo;t ship it in V1.
             </p>
             <img
@@ -206,7 +206,7 @@ function Qubera() {
             <h3 className="cs__decision-title">Press Release Summaries and Sentiment Analysis</h3>
             <p className="cs__body">
               New press releases are summarized automatically. Analysts see a sentiment score
-              on a color-coded scale &mdash; positive, neutral, negative &mdash; without
+              on a color-coded scale (positive, neutral, negative) without
               having to read the full release first. If something warrants deeper attention,
               it&rsquo;s one click away.
             </p>
@@ -225,7 +225,7 @@ function Qubera() {
           <p className="cs__label fade-up">Validation</p>
           <div className="cs__prose fade-up">
             <p className="cs__body">
-              Testing was done with actual clients &mdash; financial analysts and
+              Testing was done with actual clients, financial analysts and
               institutional users who were evaluating the product for adoption.
             </p>
             <p className="cs__body">
@@ -244,9 +244,9 @@ function Qubera() {
           <div className="cs__prose fade-up">
             <p className="cs__body">
               This project taught me how much context matters when designing for expert
-              users. Financial analysts aren&rsquo;t confused about their work &mdash;
-              they&rsquo;re constrained by the tools available to them. The design challenge
-              wasn&rsquo;t simplification. It was elimination &mdash; removing every step
+              users. Financial analysts aren&rsquo;t confused about their work.
+              They&rsquo;re constrained by the tools available to them. The design challenge
+              wasn&rsquo;t simplification. It was elimination. Removing every step
               between an analyst and the insight they were already capable of drawing.
             </p>
             <p className="cs__body">
@@ -262,7 +262,7 @@ function Qubera() {
               the story of this project.
             </p>
             <p className="cs__body cs__body--emphasis">
-              The best AI tools don&rsquo;t replace expert judgment &mdash; they clear the
+              The best AI tools don&rsquo;t replace expert judgment. They clear the
               path to it.
             </p>
           </div>

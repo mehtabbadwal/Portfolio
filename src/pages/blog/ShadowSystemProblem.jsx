@@ -29,7 +29,7 @@ function ShadowSystemProblem() {
 
       <Paragraph>
         The tool is there. The team uses it. And yet, alongside it, a parallel system
-        has quietly grown &mdash; one the team built themselves, one that nobody asked
+        has quietly grown. One the team built themselves, one that nobody asked
         for, and one that somehow works better for the people doing the work.
       </Paragraph>
 
@@ -51,9 +51,9 @@ function ShadowSystemProblem() {
 
       <Paragraph>
         When a tool is designed to make work visible to the organization, it is
-        optimized for the person reading the data &mdash; not the person producing it.
+        optimized for the person reading the data, not the person producing it.
         The ticket structure, the status labels, the audit trail, the reporting
-        dashboard &mdash; these are features for managers and stakeholders. They serve
+        dashboard. These are features for managers and stakeholders. They serve
         the organization&rsquo;s need for oversight.
       </Paragraph>
 
@@ -61,7 +61,7 @@ function ShadowSystemProblem() {
         The person actually doing the work gets a different experience. They get a
         system that asks them to translate their thinking into a format that was never
         really designed for thinking. And so they do the thinking somewhere else
-        &mdash; in a Notion page, in a spreadsheet, in a thread &mdash; and then they
+        (in a Notion page, in a spreadsheet, in a thread) and then they
         transcribe the outcome into the mandated tool.
       </Paragraph>
 
@@ -72,7 +72,7 @@ function ShadowSystemProblem() {
       <PullQuote>
         This is what psychologists call an autonomy gap. When people feel that a tool
         is monitoring their work rather than supporting it, they don&rsquo;t abandon
-        it &mdash; they can&rsquo;t, it&rsquo;s mandatory &mdash; but they minimize
+        it (they can&rsquo;t, it&rsquo;s mandatory) but they minimize
         their real cognitive investment in it.
       </PullQuote>
 
@@ -102,7 +102,7 @@ function ShadowSystemProblem() {
       <Paragraph>
         The question we should be asking before a single screen is designed is: who is
         this feature for? And we need to be honest enough to separate the answer into
-        two distinct users &mdash; the person doing the work, and the person
+        two distinct users: the person doing the work, and the person
         overseeing it. They are not the same person. They do not have the same job.
         And designing a single interface that tries to serve both equally usually ends
         up serving neither particularly well.
@@ -115,12 +115,12 @@ function ShadowSystemProblem() {
       </Paragraph>
 
       <Paragraph>
-        The organizational job &mdash; what this feature helps the company see, track,
+        The organizational job: what this feature helps the company see, track,
         report, or control.
       </Paragraph>
 
       <Paragraph>
-        The individual job &mdash; what this feature helps the person doing the work
+        The individual job: what this feature helps the person doing the work
         think, decide, prioritize, or execute.
       </Paragraph>
 
@@ -131,13 +131,13 @@ function ShadowSystemProblem() {
 
       <Paragraph>
         And if you ship it without that, you will create the conditions for a shadow
-        system &mdash; because users will go find a tool that does serve their actual
+        system, because users will go find a tool that does serve their actual
         job, even if they have to build it themselves in a spreadsheet.
       </Paragraph>
 
       <Paragraph>
         The goal isn&rsquo;t to eliminate organizational visibility. Businesses need
-        that and it&rsquo;s a legitimate requirement. The goal is to earn it &mdash;
+        that and it&rsquo;s a legitimate requirement. The goal is to earn it
         by making the tool genuinely useful to the person doing the work first, so
         that the organizational visibility is a byproduct of real use rather than a
         tax on top of it.
@@ -146,7 +146,7 @@ function ShadowSystemProblem() {
       <PullQuote>
         When users feel like a tool is working for them, they use it completely. When
         they feel like it&rsquo;s working for someone watching them, they use it
-        minimally &mdash; and they build something better on the side.
+        minimally. And they build something better on the side.
       </PullQuote>
 
       <Paragraph>

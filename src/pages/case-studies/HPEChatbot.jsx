@@ -92,7 +92,7 @@ function HPEChatbot() {
               <p className="cs__body">
                 The chatbot wasn&rsquo;t failing because the AI was bad. It was failing
                 because it was designed like a menu system pretending to be a conversation
-                &mdash; rigid navigation, link dumps instead of answers, and no
+                : rigid navigation, link dumps instead of answers, and no
                 acknowledgment of its own limitations.
               </p>
             </div>
@@ -117,10 +117,10 @@ function HPEChatbot() {
           <div className="cs__prose fade-up">
             <p className="cs__body">
               Customer Success Managers, Network Administrators, Root Account Managers
-              &mdash; technical professionals troubleshooting live issues when they reach
+              , technical professionals troubleshooting live issues when they reach
               for the chatbot. When a network is down, seconds matter. These users ask
               questions the way they&rsquo;d ask a colleague. When they can&rsquo;t get a
-              direct answer, they don&rsquo;t wait &mdash; they call someone.
+              direct answer, they don&rsquo;t wait. They call someone.
             </p>
             <p className="cs__body">
               That reality forced the design to be different.
@@ -139,14 +139,14 @@ function HPEChatbot() {
               making it trustworthy.
             </p>
             <p className="cs__body">
-              We had 3 weeks and AI that wasn&rsquo;t perfect. The temptation &mdash; and
-              the stakeholder pressure &mdash; was to hide that. Make it look smarter than
+              We had 3 weeks and AI that wasn&rsquo;t perfect. The temptation, and
+              the stakeholder pressure, was to hide that. Make it look smarter than
               it was. I disagreed. Users who sense a system is concealing its limitations
-              don&rsquo;t trust it &mdash; they abandon it.
+              don&rsquo;t trust it. They abandon it.
             </p>
             <p className="cs__body cs__body--emphasis">
               The insight that changed everything: users don&rsquo;t need perfect AI. They
-              need to feel in control. That shifted our entire frame &mdash; from
+              need to feel in control. That shifted our entire frame, from
               &ldquo;make AI smarter&rdquo; to &ldquo;make AI honest.&rdquo;
             </p>
           </div>
@@ -170,11 +170,11 @@ function HPEChatbot() {
             </p>
             <p className="cs__body">
               My proposal: keep both. Design a seamless toggle between AI mode and Classic
-              mode &mdash; switch anytime, no conversation lost.
+              mode. Switch anytime, no conversation lost.
             </p>
             <p className="cs__body">
               This felt risky to stakeholders. Why give users an escape route? What we found
-              was the opposite of what everyone feared &mdash; the escape route was what
+              was the opposite of what everyone feared. The escape route was what
               made people willing to try. The safety net enabled the risk-taking. When they
               feel trapped, they resist.
             </p>
@@ -206,7 +206,7 @@ function HPEChatbot() {
             </p>
             <img
               src={`${import.meta.env.BASE_URL}chatbot-natural-conversation.webp`}
-              alt="Natural conversation replaces rigid menus — personalized greeting, context awareness, and intelligent suggestions"
+              alt="Natural conversation replaces rigid menus with personalized greeting, context awareness, and intelligent suggestions"
               className="cs__solution-img"
             />
           </div>
@@ -216,7 +216,7 @@ function HPEChatbot() {
             <h3 className="cs__decision-title">Cite sources, don&rsquo;t hide uncertainty.</h3>
             <p className="cs__body">
               The old system linked to 50-page PDFs. The new experience reads the
-              documentation and answers directly &mdash; with a source citation users can
+              documentation and answers directly, with a source citation users can
               verify. That citation was one of the most important design decisions in the
               project. Transparency increased trust, it didn&rsquo;t decrease it.
             </p>
@@ -227,7 +227,7 @@ function HPEChatbot() {
             </p>
             <img
               src={`${import.meta.env.BASE_URL}chatbot-cite-sources.webp`}
-              alt="AI reads and explains documentation in seconds — no more hunting through 50-page PDFs"
+              alt="AI reads and explains documentation in seconds, no more hunting through 50-page PDFs"
               className="cs__solution-img"
             />
           </div>
@@ -236,7 +236,7 @@ function HPEChatbot() {
           <div className="cs__decision-block fade-up">
             <h3 className="cs__decision-title">Live answers, not live links.</h3>
             <p className="cs__body">
-              Same question, two approaches &mdash; Old: click through menus, get
+              Same question, two approaches. Old: click through menus, get
               documentation links, find the answer yourself. New: ask naturally, get
               &ldquo;You have 3 devices with expired contracts in APJ. Would you like to
               renew them?&rdquo; The shift wasn&rsquo;t technical. It was a choice about
@@ -251,7 +251,7 @@ function HPEChatbot() {
             </div>
             <img
               src={`${import.meta.env.BASE_URL}chatbot-trust.webp`}
-              alt="Trust through transparency — optional feedback, quick ratings, and always-available human support"
+              alt="Trust through transparency with optional feedback, quick ratings, and always-available human support"
               className="cs__solution-img"
             />
           </div>
@@ -260,7 +260,7 @@ function HPEChatbot() {
           <div className="cs__decision-block fade-up">
             <h3 className="cs__decision-title">Make it work on mobile.</h3>
             <p className="cs__body">
-              Mobile and tablet adoption was nearly zero &mdash; users avoided the chatbot
+              Mobile and tablet adoption was nearly zero. Users avoided the chatbot
               on smaller screens.
             </p>
             <img
@@ -279,7 +279,7 @@ function HPEChatbot() {
           <div className="cs__prose fade-up">
             <p className="cs__body">
               50 common queries across all three user types. 78% correct on first attempt,
-              94% after clarification &mdash; within acceptable range for the rollout.
+              94% after clarification, within acceptable range for the rollout.
               Prototyping with Claude and Cursor let us test conversational patterns in
               hours instead of days, which was the only reason the 3-week timeline was
               possible.
@@ -300,7 +300,7 @@ function HPEChatbot() {
               I was splitting time between this chatbot redesign and HPE PFA, managing
               priorities through the product roadmap with individual PMs. The timeline was
               tight enough that I built test flows using Claude and Cursor just to move
-              fast enough &mdash; that wasn&rsquo;t in the original plan.
+              fast enough. That wasn&rsquo;t in the original plan.
             </p>
             <p className="cs__body">
               We tested 50 common queries across all user types. 78% correct on first
@@ -324,13 +324,13 @@ function HPEChatbot() {
             <p className="cs__body">
               What I&rsquo;d do differently: establish baseline metrics before launch, not
               after. We reconstructed pre-launch data from support logs and it was messy.
-              And I&rsquo;d design uncertainty as a first-class pattern from day one &mdash;
+              And I&rsquo;d design uncertainty as a first-class pattern from day one.
               &ldquo;I&rsquo;m not sure, but here&rsquo;s what I found&rdquo; should have
               been core, not an afterthought.
             </p>
             <p className="cs__body cs__body--emphasis">
-              The biggest lesson: AI doesn&rsquo;t need to be perfect to be useful &mdash;
-              it needs to be honest.
+              The biggest lesson: AI doesn&rsquo;t need to be perfect to be useful.
+              It needs to be honest.
             </p>
           </div>
         </div>
