@@ -8,7 +8,7 @@ function Footer() {
         <div className="footer__brand">
           <p className="footer__name">Mehtab Badwal</p>
           <span className="footer__sep" aria-hidden="true">·</span>
-          <p className="footer__tagline">Designer who reads people before screens.</p>
+          <p className="footer__tagline">Came for the pixels. Stayed for the psychology.</p>
         </div>
 
         <div className="footer__meta">
