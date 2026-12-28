@@ -2,12 +2,12 @@ import { Outlet } from 'react-router-dom';
 import Header from './Header';
 import Footer from './Footer';
 import PageTransition from './PageTransition';
-import InkDrop from './InkDrop';
+import WarmSpot from './WarmSpot';
 
 function Layout() {
   return (
     <>
-      <InkDrop />
+      <WarmSpot />
       <Header />
       <main>
         <PageTransition>
