@@ -207,7 +207,6 @@ function Landing() {
                 <li>Norman</li>
                 <li>Mental Models</li>
                 <li>Kahneman</li>
-                <li>Strategic Design</li>
               </ul>
             </div>
 
@@ -216,8 +215,6 @@ function Landing() {
               <ul className="practice__list">
                 <li>Figma</li>
                 <li>Claude Code</li>
-                <li>Jira</li>
-                <li>Notion</li>
                 <li>Lovable</li>
               </ul>
             </div>
@@ -225,12 +222,11 @@ function Landing() {
             <div className="practice__col fade-up stagger-3">
               <p className="practice__col-title">Domains I work in</p>
               <ul className="practice__list">
-                <li>Enterprise</li>
-                <li>AI</li>
-                <li>Field Service</li>
+                <li>Conversational AI</li>
+                <li>Agentic Products</li>
+                <li>Enterprise B2B</li>
                 <li>Fintech</li>
-                <li>Startups</li>
-                <li>Marketing</li>
+                <li>Field Service</li>
               </ul>
             </div>
           </div>
