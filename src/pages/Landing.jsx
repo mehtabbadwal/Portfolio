@@ -111,14 +111,14 @@ function Landing() {
           <div className="hero__content">
             <div className="hero__accent-line fade-up stagger-1" />
             <h1 className="hero__statement fade-up stagger-1">
-              <span className="hero__statement-line">Most designers bring skills.</span>
-              <span className="hero__statement-line hero__statement-line--accent">I bring understanding.</span>
+              <span className="hero__statement-line">People tell machines things</span>
+              <span className="hero__statement-line hero__statement-line--accent">they won&rsquo;t say out loud to another person.</span>
             </h1>
             <p className="hero__subhead fade-up stagger-2">
-              Hidden behaviors. Emotional friction. The reason a well-built product still doesn&rsquo;t land.
+              I design conversational AI that respects that. The timing, the tone, the recovery when the system gets it wrong. Behavioral design applied where it matters most.
             </p>
             <p className="hero__bio fade-up stagger-3">
-              I&rsquo;m <em>Mehtab</em>. Came to UX through fashion. The lens stayed the same. Six years in enterprise, AI, and 0&rarr;1 products.
+              I&rsquo;m <em>Mehtab</em>. Came to UX through fashion. Now I design the conversations people have with AI.
             </p>
             <div className="hero__actions fade-up stagger-4">
               <Link to="/work" className="btn btn--filled">See the work &rarr;</Link>
