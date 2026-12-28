@@ -74,12 +74,12 @@ const testimonials = [
 
 const articles = [
   {
-    title: 'Your AI Has a Personality Disorder',
-    excerpt: 'The most corrosive failure in AI product design isn\u2019t hallucination. It\u2019s the voice that keeps changing.',
+    title: 'The Holiday Ritual Your Chatbot Will Never Understand',
+    excerpt: 'What advent calendars, gift wrapping, and an eight-second pause teach us about designing with time.',
     date: 'DEC 2026',
-    readTime: '8 min read',
+    readTime: '7 min read',
     publication: 'Bootcamp',
-    url: 'https://medium.com/design-bootcamp/your-ai-has-a-personality-disorder-ac22d04dfae2',
+    url: 'https://medium.com/design-bootcamp/the-holiday-ritual-your-chatbot-will-never-understand-acf447b754e8',
   },
   {
     title: 'Why Fashion Designers Sketch in Fabric, Not Pixels',
@@ -274,7 +274,7 @@ function Landing() {
       <section id="writing" className="writing section">
         <div className="container">
           <div className="writing__header fade-up">
-            <p className="section-label">Mind Meets Design</p>
+            <p className="section-label">Published Writing</p>
             <span className="section-rule section-rule--terracotta" aria-hidden="true" />
           </div>
 
@@ -321,7 +321,7 @@ function Landing() {
           </div>
 
           <div className="writing__footer fade-up">
-            <p className="writing__footer-text">15 pieces published. More on the way.</p>
+            <p className="writing__footer-text">16 pieces published. More on the way.</p>
             <Link to="/writing" className="writing__view-all">All pieces &rarr;</Link>
           </div>
         </div>

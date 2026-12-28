@@ -24,6 +24,14 @@ const mmdArticles = [
 
 const publications = [
   {
+    publication: 'Bootcamp',
+    date: 'DEC 2026',
+    title: 'The holiday ritual your chatbot will never understand',
+    description: 'What advent calendars, gift wrapping, and an eight-second pause teach us about designing with time.',
+    url: 'https://medium.com/design-bootcamp/the-holiday-ritual-your-chatbot-will-never-understand-acf447b754e8',
+    image: '/holiday-ritual-hero.jpeg',
+  },
+  {
     publication: 'UX Collective',
     date: 'DEC 2026',
     title: 'Why fashion designers sketch in fabric, not pixels',
