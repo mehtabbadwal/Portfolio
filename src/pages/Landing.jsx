@@ -74,25 +74,27 @@ const testimonials = [
 
 const articles = [
   {
-    title: 'The Shadow System Problem',
-    excerpt: 'Users don\u2019t build workarounds because they don\u2019t understand the tool. They build them because they understand it perfectly.',
-    date: 'MAR 2025',
+    title: 'Your AI Has a Personality Disorder',
+    excerpt: 'The most corrosive failure in AI product design isn\u2019t hallucination. It\u2019s the voice that keeps changing.',
+    date: 'DEC 2026',
     readTime: '8 min read',
-    slug: 'shadow-system-problem',
+    publication: 'Bootcamp',
+    url: 'https://medium.com/design-bootcamp/your-ai-has-a-personality-disorder-ac22d04dfae2',
   },
   {
-    title: 'The Colleague Problem',
-    excerpt: 'The most common onboarding flow isn\u2019t the one you designed. It\u2019s the colleague three desks away.',
-    date: 'APR 2025',
+    title: 'Why Fashion Designers Sketch in Fabric, Not Pixels',
+    excerpt: 'The medium you prototype in shapes the solutions you can imagine. Fashion\u2019s draping studio knows this. Product design is catching up.',
+    date: 'DEC 2026',
     readTime: '7 min read',
-    slug: 'the-colleague-problem',
+    publication: 'UX Collective',
+    url: 'https://medium.com/user-experience-design-1/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b',
   },
   {
-    title: 'Why Users Don\u2019t Say What They Feel',
-    excerpt: 'Most research asks what people think. But much of what drives behavior happens before thought \u2014 in instinct, emotion, and physical reaction.',
-    date: 'OCT 2024',
-    readTime: '7 min read',
-    slug: 'why-users-dont-say-what-they-feel',
+    title: 'The Two-Hat Problem',
+    excerpt: 'Every AI product team is split between what the model can do and what the user actually needs. The gap between those two conversations is where most products fail.',
+    date: 'MAY 2025',
+    readTime: '9 min read',
+    slug: 'the-two-hat-problem',
   },
 ];
 
@@ -277,28 +279,49 @@ function Landing() {
           </div>
 
           <div className="writing__list">
-            {articles.map((article, i) => (
-              <Link
-                to={`/blog/${article.slug}`}
-                key={article.slug}
-                className={`writing-item fade-up stagger-${i + 1}`}
-              >
-                <span className="writing-item__number">0{i + 1}</span>
-                <div className="writing-item__body">
-                  <h3 className="writing-item__title">{article.title}</h3>
-                  <p className="writing-item__excerpt">{article.excerpt}</p>
-                </div>
-                <div className="writing-item__meta">
-                  <span className="writing-item__date">{article.date}</span>
-                  <span className="writing-item__read-time">{article.readTime}</span>
-                  <span className="writing-item__arrow" aria-hidden="true">&rarr;</span>
-                </div>
-              </Link>
-            ))}
+            {articles.map((article, i) => {
+              const inner = (
+                <>
+                  <span className="writing-item__number">0{i + 1}</span>
+                  <div className="writing-item__body">
+                    <h3 className="writing-item__title">{article.title}</h3>
+                    <p className="writing-item__excerpt">{article.excerpt}</p>
+                  </div>
+                  <div className="writing-item__meta">
+                    {article.publication && (
+                      <span className="writing-item__publication">{article.publication}</span>
+                    )}
+                    <span className="writing-item__date">{article.date}</span>
+                    <span className="writing-item__read-time">{article.readTime}</span>
+                    <span className="writing-item__arrow" aria-hidden="true">&rarr;</span>
+                  </div>
+                </>
+              );
+
+              return article.url ? (
+                <a
+                  href={article.url}
+                  key={article.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`writing-item fade-up stagger-${i + 1}`}
+                >
+                  {inner}
+                </a>
+              ) : (
+                <Link
+                  to={`/blog/${article.slug}`}
+                  key={article.slug}
+                  className={`writing-item fade-up stagger-${i + 1}`}
+                >
+                  {inner}
+                </Link>
+              );
+            })}
           </div>
 
           <div className="writing__footer fade-up">
-            <p className="writing__footer-text">9 pieces published. More on the way.</p>
+            <p className="writing__footer-text">15 pieces published. More on the way.</p>
             <Link to="/writing" className="writing__view-all">All pieces &rarr;</Link>
           </div>
         </div>
@@ -317,10 +340,10 @@ function Landing() {
           <div className="cta__grid">
             <div className="cta__content">
               <h2 className="cta__heading fade-up">
-                If the depth <span className="cta__heading-accent">resonates &mdash;</span> let&rsquo;s talk.
+                Designing conversations that actually work.
               </h2>
               <p className="cta__sub fade-up">
-                I work best where the behavioral layer actually matters &mdash; where the obvious answer keeps not landing.
+                I bring behavioral psychology to conversational AI. The systems I design read the room, recover from failure, and earn trust over time.
               </p>
               <div className="cta__actions fade-up">
                 <Link to="/contact" className="btn btn--accent cta__email">
@@ -331,7 +354,7 @@ function Landing() {
                 </a>
               </div>
               <p className="cta__no-hard-feelings fade-up">
-                If not &mdash; no hard feelings. Someone else will.
+                If not, no hard feelings. Someone else will.
               </p>
               <p className="cta__chatbot-line fade-up">
                 Not ready to write an email?{' '}
@@ -353,7 +376,7 @@ function Landing() {
               <div className="cta__status">
                 <div className="cta__badge">
                   <span className="green-dot green-dot--lg" />
-                  <span>Open to senior &amp; staff UX roles</span>
+                  <span>Open to senior &amp; staff conversational AI roles</span>
                 </div>
                 <p className="cta__location">San Diego &middot; open to remote</p>
               </div>

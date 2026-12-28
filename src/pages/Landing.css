@@ -507,6 +507,15 @@
   min-width: 100px;
 }
 
+.writing-item__publication {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
 .writing-item__date {
   font-family: var(--font-mono);
   font-size: 0.6875rem;
