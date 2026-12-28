@@ -90,11 +90,12 @@ const articles = [
     url: 'https://medium.com/user-experience-design-1/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b',
   },
   {
-    title: 'The Two-Hat Problem',
-    excerpt: 'Every AI product team is split between what the model can do and what the user actually needs. The gap between those two conversations is where most products fail.',
-    date: 'MAY 2025',
-    readTime: '9 min read',
-    slug: 'the-two-hat-problem',
+    title: 'Your AI Has a Personality Disorder',
+    excerpt: 'The most corrosive failure in AI product design isn\u2019t hallucination. It\u2019s the voice that keeps changing.',
+    date: 'DEC 2026',
+    readTime: '8 min read',
+    publication: 'Bootcamp',
+    url: 'https://medium.com/design-bootcamp/your-ai-has-a-personality-disorder-ac22d04dfae2',
   },
 ];
 
