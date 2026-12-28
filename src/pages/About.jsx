@@ -198,10 +198,9 @@ function About() {
                 <strong>better questions than most stakeholders.</strong>{' '}
                 I make things &mdash; essays at{' '}
                 <a href="/writing" className="about__outside-link">Mind Meets Design</a>,
-                poems on{' '}
-                <a href="https://mehtabbadwal.substack.com/" target="_blank" rel="noopener noreferrer" className="about__outside-link">Substack</a>{' '}
-                when something needs fewer words, small design objects on{' '}
-                <a href="https://memoirsofmehtab.etsy.com" target="_blank" rel="noopener noreferrer" className="about__outside-link">Etsy</a>.
+                small design objects on{' '}
+                <a href="https://memoirsofmehtab.etsy.com" target="_blank" rel="noopener noreferrer" className="about__outside-link">Etsy</a>,
+                poetry when something needs fewer words.
                 I read and reflect more than I probably should.
               </p>
             </div>

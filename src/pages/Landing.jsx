@@ -216,6 +216,7 @@ function Landing() {
             <div className="practice__col fade-up stagger-2">
               <p className="practice__col-title">Tools I build with</p>
               <ul className="practice__list">
+                <li>My beautiful brain</li>
                 <li>Figma</li>
                 <li>Claude Code</li>
                 <li>Lovable</li>
