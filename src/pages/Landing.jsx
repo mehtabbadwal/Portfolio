@@ -125,7 +125,7 @@ function Landing() {
               <Link to="/contact" className="btn">Let&rsquo;s talk</Link>
             </div>
             <Link to="/writing" className="hero__learn-more fade-up stagger-5">
-              Or read more about how I see the work &rarr;
+              Or see what I write when no one assigns it &rarr;
             </Link>
           </div>
           <div className="hero__photo fade-up stagger-3">
