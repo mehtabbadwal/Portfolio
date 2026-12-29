@@ -22,28 +22,25 @@ function Contact() {
 
             <h1 className="contact__opening">
               Glad you&rsquo;re here.<br />
-              <span>Let&rsquo;s see if we&rsquo;re a fit.</span>
+              <span>Let&rsquo;s talk.</span>
             </h1>
 
             <p className="contact__paragraph">
-              The best conversations I have aren&rsquo;t about deliverables.
-              They&rsquo;re about <strong>the problem underneath the brief</strong>.
-              The part that doesn&rsquo;t have a name yet. The part that&rsquo;s been bothering
-              someone on the team for months.
+              I design conversational AI. The part where someone talks to a system
+              and it either earns trust or loses it in three seconds.
             </p>
 
             <p className="contact__paragraph">
-              If that&rsquo;s where you&rsquo;re stuck, I&rsquo;d like to hear about it.
-              Tell me what&rsquo;s not landing, what&rsquo;s working but feels off,
-              or what you&rsquo;ve been meaning to look at for a while.
+              Before that, I spent years in enterprise product design, learning how
+              large systems break down when no one&rsquo;s looking at the behavioral layer.
+              That&rsquo;s still where I work best: the gap between what a product does
+              and what a person actually experiences.
             </p>
 
-            <div className="contact__closer">
-              <p className="contact__closer-quote">
-                If you&rsquo;ve got a problem that doesn&rsquo;t have a name yet,
-                <span> that&rsquo;s the one I want to hear about.</span>
-              </p>
-            </div>
+            <p className="contact__paragraph">
+              If you&rsquo;re building something where the interaction is the product,
+              I&rsquo;d like to hear about it.
+            </p>
           </div>
 
           {/* Right column — contact options */}
@@ -53,7 +50,7 @@ function Contact() {
             <div className="contact__availability">
               <div className="contact__avail-row">
                 <span className="contact__green-dot" aria-hidden="true" />
-                <span className="contact__avail-text">Open to senior &amp; staff UX roles</span>
+                <span className="contact__avail-text">Open to UX and conversational AI roles</span>
               </div>
               <span className="contact__avail-note">San Diego &middot; open to remote</span>
             </div>
@@ -97,7 +94,7 @@ function Contact() {
 
               <Link to="/writing" className="contact__secondary-link">
                 <span className="contact__secondary-link-label">
-                  Mind Meets Design
+                  Published Writing
                   <span className="contact__secondary-link-meta">/ if you&rsquo;d rather read first</span>
                 </span>
                 <span className="contact__secondary-arrow" aria-hidden="true">&rarr;</span>
