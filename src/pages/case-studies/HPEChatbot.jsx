@@ -74,9 +74,7 @@ function HPEChatbot() {
       </section>
 
       {/* ── Psychology Toggle ── */}
-      <div className="container">
-        <PsychologyToggle isActive={psychActive} onToggle={() => setPsychActive(!psychActive)} />
-      </div>
+      <PsychologyToggle isActive={psychActive} onToggle={() => setPsychActive(!psychActive)} />
 
       {/* ── Problem ── */}
       <section className="cs__narrative section">

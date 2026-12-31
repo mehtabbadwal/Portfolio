@@ -9,9 +9,9 @@
 /* ── Psychology Layer: Toggle ── */
 
 .psych-toggle {
-  padding: 0;
-  margin-top: var(--space-lg);
-  margin-bottom: var(--space-lg);
+  max-width: var(--max-width);
+  margin: var(--space-lg) auto;
+  padding: 0 var(--space-md);
   transition: padding 0.3s ease, margin 0.3s ease;
 }
 
@@ -21,9 +21,9 @@
   left: 0;
   right: 0;
   z-index: 90;
+  max-width: 100%;
   padding: 0;
-  margin-top: 0;
-  margin-bottom: 0;
+  margin: 0;
   animation: psych-sticky-in 0.25s ease both;
 }
 
