@@ -168,7 +168,7 @@ function HPEChatbot() {
           <h2 className="cs__section-heading fade-up">Give Users an Escape Route</h2>
           <PsychologyMarker
             principle="Reactance Theory"
-            insight="When people feel their freedom of choice is threatened, they resist — even if the new option is objectively better. Keeping Classic mode available reduced psychological reactance, making users more willing to try AI mode voluntarily."
+            insight="When people feel their freedom of choice is threatened, they resist, even if the new option is objectively better. Keeping Classic mode available reduced psychological reactance, making users more willing to try AI mode voluntarily."
             isVisible={psychActive}
             delay={0}
           />
@@ -214,7 +214,7 @@ function HPEChatbot() {
             <h3 className="cs__decision-title">Natural conversation over menus.</h3>
             <PsychologyMarker
               principle="Cognitive Load Theory"
-              insight="Menu-driven interfaces force users to hold the system's structure in working memory — which categories exist, where things might be filed, what path to take. Natural language shifts that burden to the system, freeing cognitive resources for the actual task."
+              insight="Menu-driven interfaces force users to hold the system's structure in working memory: which categories exist, where things might be filed, what path to take. Natural language shifts that burden to the system, freeing cognitive resources for the actual task."
               isVisible={psychActive}
               delay={0.1}
             />
@@ -236,7 +236,7 @@ function HPEChatbot() {
             <h3 className="cs__decision-title">Cite sources, don&rsquo;t hide uncertainty.</h3>
             <PsychologyMarker
               principle="Trust Calibration"
-              insight="Users don't need systems to be perfect — they need to know exactly how reliable the system is. Source citations let users calibrate their trust based on evidence rather than blind faith, which paradoxically increases overall trust."
+              insight="Users don't need systems to be perfect. They need to know exactly how reliable the system is. Source citations let users calibrate their trust based on evidence rather than blind faith, which paradoxically increases overall trust."
               isVisible={psychActive}
               delay={0.2}
             />
@@ -253,7 +253,7 @@ function HPEChatbot() {
             </p>
             <PsychologyMarker
               principle="Labor Illusion"
-              insight="People value outcomes more when they can see effort behind them. A processing indicator signals the system is 'working hard' on their behalf — the same answer feels more trustworthy when it appears to have required computation."
+              insight="People value outcomes more when they can see effort behind them. A processing indicator signals the system is 'working hard' on their behalf. The same answer feels more trustworthy when it appears to have required computation."
               isVisible={psychActive}
               delay={0.3}
             />
