@@ -56,7 +56,7 @@
 }
 
 .psych-toggle__inner {
-  max-width: 680px;
+  max-width: var(--max-width);
   margin: 0 auto;
   display: flex;
   align-items: center;
