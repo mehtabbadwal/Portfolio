@@ -1,29 +1,54 @@
-import { useState } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import './PsychologyLayer.css';
 
 export function PsychologyToggle({ isActive, onToggle }) {
+  const toggleRef = useRef(null);
+  const sentinelRef = useRef(null);
+  const [isSticky, setIsSticky] = useState(false);
+
+  useEffect(() => {
+    const sentinel = sentinelRef.current;
+    if (!sentinel) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setIsSticky(!entry.isIntersecting);
+      },
+      { threshold: 0, rootMargin: '-80px 0px 0px 0px' }
+    );
+
+    observer.observe(sentinel);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <div className="psych-toggle">
-      <div className="psych-toggle__inner">
-        <div className="psych-toggle__text">
-          <span className="psych-toggle__label">Director&rsquo;s Commentary</span>
-          <span className="psych-toggle__sub">See the behavioral psychology behind each design decision</span>
+    <>
+      <div ref={sentinelRef} className="psych-toggle-sentinel" />
+      <div
+        ref={toggleRef}
+        className={`psych-toggle ${isSticky ? 'psych-toggle--sticky' : ''}`}
+      >
+        <div className="psych-toggle__inner">
+          <div className="psych-toggle__text">
+            <span className="psych-toggle__label">Director&rsquo;s Commentary</span>
+            <span className="psych-toggle__sub">See the behavioral psychology behind each design decision</span>
+          </div>
+          <button
+            className={`psych-toggle__switch ${isActive ? 'psych-toggle__switch--active' : ''}`}
+            onClick={onToggle}
+            aria-pressed={isActive}
+            aria-label="Toggle psychology annotations"
+          >
+            <span className="psych-toggle__knob" />
+          </button>
         </div>
-        <button
-          className={`psych-toggle__switch ${isActive ? 'psych-toggle__switch--active' : ''}`}
-          onClick={onToggle}
-          aria-pressed={isActive}
-          aria-label="Toggle psychology annotations"
-        >
-          <span className="psych-toggle__knob" />
-        </button>
       </div>
-    </div>
+    </>
   );
 }
 
 export function PsychologyMarker({ principle, insight, isVisible, delay = 0 }) {
-  const [isExpanded, setIsExpanded] = useState(false);
+  const [isExpanded, setIsExpanded] = useState(true);
 
   if (!isVisible) return null;
 
