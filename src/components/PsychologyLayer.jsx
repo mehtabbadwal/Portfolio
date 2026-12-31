@@ -12,7 +12,8 @@ export function PsychologyToggle({ isActive, onToggle }) {
 
     const observer = new IntersectionObserver(
       ([entry]) => {
-        setIsSticky(!entry.isIntersecting);
+        // Only sticky when sentinel has scrolled above viewport, not when below fold
+        setIsSticky(!entry.isIntersecting && entry.boundingClientRect.top < 0);
       },
       { threshold: 0, rootMargin: '-80px 0px 0px 0px' }
     );
