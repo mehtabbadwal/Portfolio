@@ -9,7 +9,8 @@
 /* ── Psychology Layer: Toggle ── */
 
 .psych-toggle {
-  padding: 0 var(--space-md);
+  padding: 0;
+  margin-top: var(--space-lg);
   margin-bottom: var(--space-lg);
   transition: padding 0.3s ease, margin 0.3s ease;
 }
@@ -21,6 +22,7 @@
   right: 0;
   z-index: 90;
   padding: 0;
+  margin-top: 0;
   margin-bottom: 0;
   animation: psych-sticky-in 0.25s ease both;
 }
@@ -56,8 +58,6 @@
 }
 
 .psych-toggle__inner {
-  max-width: var(--max-width);
-  margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -66,7 +66,7 @@
   border: 1px solid var(--color-border);
   border-radius: 12px;
   background: var(--color-card);
-  transition: max-width 0.3s ease, border-radius 0.3s ease, padding 0.3s ease;
+  transition: border-radius 0.3s ease, padding 0.3s ease;
 }
 
 .psych-toggle__text {
