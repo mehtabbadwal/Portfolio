@@ -1,12 +1,15 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import { AnimatedDivider } from '../AnimatedDivider';
 import { ScrollProgress } from '../../components/ScrollProgress';
 import { MetricCounter } from '../../components/MetricCounter';
+import { PsychologyToggle, PsychologyMarker } from '../../components/PsychologyLayer';
 import './HPEChatbot.css';
 
 function HPEChatbot() {
   const pageRef = useScrollReveal();
+  const [psychActive, setPsychActive] = useState(false);
 
   return (
     <div className="cs" ref={pageRef}>
@@ -69,6 +72,9 @@ function HPEChatbot() {
           </div>
         </div>
       </section>
+
+      {/* ── Psychology Toggle ── */}
+      <PsychologyToggle isActive={psychActive} onToggle={() => setPsychActive(!psychActive)} />
 
       {/* ── Problem ── */}
       <section className="cs__narrative section">
@@ -158,6 +164,12 @@ function HPEChatbot() {
         <div className="container">
           <p className="cs__label fade-up">Risky Decision</p>
           <h2 className="cs__section-heading fade-up">Give Users an Escape Route</h2>
+          <PsychologyMarker
+            principle="Reactance Theory"
+            insight="When people feel their freedom of choice is threatened, they resist — even if the new option is objectively better. Keeping Classic mode available reduced psychological reactance, making users more willing to try AI mode voluntarily."
+            isVisible={psychActive}
+            delay={0}
+          />
           <div className="cs__prose fade-up">
             <p className="cs__body">
               The product team wanted to sunset the old chatbot and force everyone onto the
@@ -198,6 +210,12 @@ function HPEChatbot() {
           {/* Decision 1 */}
           <div className="cs__decision-block fade-up">
             <h3 className="cs__decision-title">Natural conversation over menus.</h3>
+            <PsychologyMarker
+              principle="Cognitive Load Theory"
+              insight="Menu-driven interfaces force users to hold the system's structure in working memory — which categories exist, where things might be filed, what path to take. Natural language shifts that burden to the system, freeing cognitive resources for the actual task."
+              isVisible={psychActive}
+              delay={0.1}
+            />
             <p className="cs__body">
               We removed menus entirely. Users type questions like they&rsquo;d ask a
               colleague. Testing surfaced something unexpected: users preferred occasionally
@@ -214,6 +232,12 @@ function HPEChatbot() {
           {/* Decision 2 */}
           <div className="cs__decision-block fade-up">
             <h3 className="cs__decision-title">Cite sources, don&rsquo;t hide uncertainty.</h3>
+            <PsychologyMarker
+              principle="Trust Calibration"
+              insight="Users don't need systems to be perfect — they need to know exactly how reliable the system is. Source citations let users calibrate their trust based on evidence rather than blind faith, which paradoxically increases overall trust."
+              isVisible={psychActive}
+              delay={0.2}
+            />
             <p className="cs__body">
               The old system linked to 50-page PDFs. The new experience reads the
               documentation and answers directly, with a source citation users can
@@ -225,6 +249,12 @@ function HPEChatbot() {
               indicator than when responses appeared instantly. Instant felt suspicious.
               &ldquo;Too good to be true&rdquo; was how one tester put it.
             </p>
+            <PsychologyMarker
+              principle="Labor Illusion"
+              insight="People value outcomes more when they can see effort behind them. A processing indicator signals the system is 'working hard' on their behalf — the same answer feels more trustworthy when it appears to have required computation."
+              isVisible={psychActive}
+              delay={0.3}
+            />
             <img
               src={`${import.meta.env.BASE_URL}chatbot-cite-sources.webp`}
               alt="AI reads and explains documentation in seconds, no more hunting through 50-page PDFs"
